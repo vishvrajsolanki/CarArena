@@ -1,0 +1,396 @@
+﻿.body_contact_us_page {
+    background:
+        radial-gradient(ellipse at 12% 0%, rgba(94, 23, 39, 0.24), transparent 46%),
+        radial-gradient(ellipse at 88% 42%, rgba(37, 49, 68, 0.16), transparent 48%),
+        linear-gradient(135deg, #090a0d 0%, #141317 58%, #09090b 100%);
+    background-attachment: fixed;
+    animation: cararena-page-open 700ms ease both;
+}
+
+@keyframes cararena-page-open { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .body_contact_us_page { animation: none; } }
+#navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+
+
+    background: rgba(15, 15, 18, 0.539);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    position: sticky;
+    top: 1rem;
+    z-index: 100;
+
+    padding: 0.8rem 2rem;
+    margin: 2rem auto 3rem;
+    width: 96%;
+
+    border-radius: 20px;
+    border: 1px solid rgba(255, 215, 0, 0.25);
+
+
+    box-shadow:
+        0 0 20px rgba(255, 215, 0, 0.08),
+        0 8px 24px rgba(0, 0, 0, 0.4);
+
+    transition: box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+
+#navigation:hover {
+    border-color: rgba(255, 215, 0, 0.45);
+    box-shadow:
+        0 0 30px rgba(255, 215, 0, 0.15),
+        0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+
+#cararena_logo_home_page:hover {
+    transform: scale(1.12) rotate(-3deg);
+    box-shadow: 0 0 18px rgba(255, 215, 0, 0.6);
+}
+
+
+.nav_home_page {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+
+#h1_home_page,
+#home_home_page,
+#aboutus_home_page,
+#shop_page,
+#login_home_page,
+#comparision_home_page,
+#contact_us_home_page {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    padding-bottom: 4px;
+    transition: color 0.3s ease, letter-spacing 0.3s ease;
+}
+
+
+#h1_home_page::after,
+#home_home_page::after,
+#shop_page::after,
+#aboutus_home_page::after,
+#login_home_page::after,
+#comparision_home_page::after,
+#contact_us_home_page::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: linear-gradient(90deg, #ff6b35, gold);
+    transition: width 0.35s ease;
+}
+
+
+#h1_home_page:hover,
+#home_home_page:hover,
+#aboutus_home_page:hover,
+#shop_page:hover,
+#login_home_page:hover,
+#comparision_home_page:hover,
+#contact_us_home_page:hover {
+    color: gold;
+    letter-spacing: 1px;
+}
+
+#h1_home_page:hover::after,
+#home_home_page:hover::after,
+#shop_page:hover::after,
+#aboutus_home_page:hover::after,
+#login_home_page:hover::after,
+#comparision_home_page:hover::after,
+#contact_us_home_page:hover::after {
+    width: 100%;
+}
+
+.body_contact_us_page #contact_header {
+    text-align: center;
+    padding: 5rem 5% 2rem;
+}
+
+.body_contact_us_page #contact_tagline {
+    color: #ff4800;
+    letter-spacing: 3px;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.body_contact_us_page #contact_heading {
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    margin: 0;
+    color: #f4f4f4;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.body_contact_us_page #contact_heading_accent {
+    color: #ff4800;
+}
+
+.body_contact_us_page #contact_subtext {
+    max-width: 32rem;
+    margin: 1rem auto 0;
+    opacity: 0.75;
+    line-height: 1.6;
+    font-size: 1rem;
+    color: #f4f4f4;
+}
+
+
+.body_contact_us_page #contact_section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    max-width: 1100px;
+    margin: 3rem auto 6rem;
+    padding: 0 5%;
+    align-items: flex-start;
+}
+
+
+.body_contact_us_page #contact_info {
+    flex: 1 1 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.body_contact_us_page .info_card {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.body_contact_us_page .info_card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(255, 215, 0, 0.4);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.5), 0 0 24px rgba(255, 180, 0, 0.15);
+}
+
+.body_contact_us_page .info_icon {
+    font-size: 1.4rem;
+    color: #ff6b35;
+    flex-shrink: 0;
+}
+
+.body_contact_us_page .info_card h3 {
+    margin: 0 0 0.3rem;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #e5e5e5;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.body_contact_us_page .info_card p {
+    margin: 0;
+    opacity: 0.75;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: #f4f4f4;
+}
+
+
+.body_contact_us_page #contact_form_wrapper {
+    flex: 1 1 380px;
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 2.5rem;
+}
+
+.body_contact_us_page #contact_form_wrapper::hover {
+    flex: 1 1 380px;
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    border-color: solid gold;
+    padding: 2.5rem;
+}
+
+.body_contact_us_page #contact_form_wrapper h2 {
+    margin: 0 0 1.5rem;
+    font-size: 1.4rem;
+    color: #f4f4f4;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.body_contact_us_page .form_row {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.2rem;
+}
+
+.body_contact_us_page .form_group {
+    flex: 1 1 150px;
+    display: flex;
+    flex-direction: column;
+}
+
+.body_contact_us_page .form_group label {
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #aaaaaa;
+    margin-bottom: 0.4rem;
+}
+
+.body_contact_us_page .form_group input,
+.body_contact_us_page .form_group textarea {
+    background: rgba(0, 0, 0, 0.35);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 0.7rem 0.9rem;
+    color: #f4f4f4;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 0.95rem;
+    transition: border-color 0.3s ease, background 0.3s ease;
+}
+
+.body_contact_us_page .form_group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.body_contact_us_page .form_group input:focus,
+.body_contact_us_page .form_group textarea:focus {
+    outline: none;
+    border-color: #ff6b35;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.body_contact_us_page #contact_submit {
+    width: 100%;
+    padding: 0.9rem;
+    margin-top: 0.5rem;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #ff4800, #ff6b35);
+    color: white;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.body_contact_us_page #contact_submit:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(255, 107, 53, 0.35);
+}
+.body_contact_us_page #footer_shop_page {
+    background: #000;
+    padding: 40px 5%;
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 50px;
+}
+
+.body_contact_us_page .footer_bottom_shop_page p {
+    color: #777;
+    font-size: 14px;
+}
+
+.body_contact_us_page #footer_brand_shop_page {
+    color: #ff4800;
+    font-size: 24px;
+}
+
+.menu_toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: gold;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+
+    .menu_toggle {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .nav.active {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #contact_header {
+        padding: 40px 20px;
+    }
+
+    #contact_heading {
+        font-size: 36px;
+    }
+
+    #contact_subtext {
+        font-size: 15px;
+    }
+
+    #contact_section {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    #contact_info {
+        width: 100%;
+    }
+
+    .info_card {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    #contact_form_wrapper {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .form_row {
+        flex-direction: column;
+    }
+
+    .form_group {
+        width: 100%;
+    }
+
+    input,
+    textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+
+.inline_gold_wide { color: gold; letter-spacing: 1px; }
+.form_status { min-height: 1.4em; color: #d9bd7c; font-size: .88rem; }

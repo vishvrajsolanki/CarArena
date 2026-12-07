@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in with mobile | CarArena</title>
+
+<link rel="stylesheet" href="login_page.css">
+    <link rel="stylesheet" href="theme.css">
+    <script src="theme.js" defer></script>
+    <script src="sign_in_with_mobile.js" defer></script>
+</head>
+<body class="log_body">
+    <main class="login_layout">
+        <section class="login_brand" aria-label="About CarArena">
+            <a class="login_brand_mark" href="home_page.html" aria-label="CarArena home">
+                <img src="cararena.png" alt="">
+                <span>CarArena</span>
+            </a>
+            <p class="login_eyebrow">Welcome back</p>
+            <h1>Sign in and keep your CarArena journey <span>moving.</span></h1>
+            <p class="login_brand_copy">Use your registered mobile number to continue.</p>
+        </section>
+
+        <form class="Login" id="mobile_signin_form" action="mob_otp.html" method="get" aria-labelledby="mobile_title" novalidate>
+            <a href="login_page.html" class="auth_back">← <span>Back to sign in</span></a>
+            <div class="login_form_heading">
+                <p class="login_eyebrow">Sign in with mobile</p>
+                <h2 class="log" id="mobile_title">Mobile number</h2>
+                <p class="login_subheading">Enter the 10-digit number registered to your account.</p>
+            </div>
+            <div class="login_field">
+                <label for="mo_no">Mobile number</label>
+                <input type="tel" id="mo_no" name="mobile" placeholder="10-digit mobile number" autocomplete="tel" inputmode="numeric" aria-describedby="mobile_error" pattern="[0-9]{10}" maxlength="10" title="Enter exactly 10 digits" required>
+                <span class="field_message" id="mobile_error" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="auth_primary">Send sign-in code</button>
+        </form>
+    </main>
+    
+<footer id="footer_home_page" class="site_footer">
+    <div class="site_footer_inner">
+        <div class="site_footer_top">
+            <div>
+                <a class="site_footer_brand" href="home_page.html">CarArena<span>.</span></a>
+                <p>Discover the machines. Compare the legends. Find your next drive.</p>
+            </div>
+            <a class="site_footer_cta" href="shop_page.html">Explore the collection <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <nav class="site_footer_columns" aria-label="Footer navigation">
+            <div><h2>Explore</h2><a href="shop_page.html">Shop all cars</a><a href="comparision_page.html">Compare cars</a></div>
+            <div><h2>CarArena</h2><a href="home_page.html">Home</a><a href="about_us(home).html">About us</a><a href="contact_us.html">Contact</a></div>
+            <div><h2>Your account</h2><a href="login_page.html">Sign in</a><a href="sign_up_page.html">Create an account</a></div>
+        </nav>
+        <div class="site_footer_bottom"><p>&copy; 2026 CarArena. All rights reserved.</p><span>Precision <i aria-hidden="true">&middot;</i> Power <i aria-hidden="true">&middot;</i> Pursuit</span></div>
+    </div>
+</footer>
+</body>
+</html>

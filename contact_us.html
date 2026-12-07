@@ -1,0 +1,134 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - CarArena</title>
+    <link rel="stylesheet" href="contact_us.css">
+<link rel="stylesheet" href="theme.css">
+    <script src="theme.js" defer></script>
+    <script src="contact_us.js" defer></script>
+</head>
+
+<body class="body_contact_us_page">
+    <div id="navigation" class="header">
+
+    <div class="logo">
+        <a href="home_page.html" id="h1_home_page">
+            <h1>CarArena</h1>
+        </a>
+    </div>
+
+    <button class="menu_toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav">☰</button>
+
+    <nav class="nav_home_page nav" id="nav">
+        <a href="home_page.html" id="home_home_page">Home</a>
+        <a href="about_us(home).html" id="aboutus_home_page">About Us</a>
+        <a href="shop_page.html" id="shop_page">Shop</a>
+        <a href="comparision_page.html" id="comparision_home_page">Comparision</a>
+        <a href="contact_us.html" id="contact_us_home_page" class="inline_gold_wide">Contact us</a>
+        <a href="login_page.html" id="login_home_page">Login</a>
+    </nav>
+
+</div>
+
+    <div id="contact_header">
+        <p id="contact_tagline">GET IN TOUCH</p>
+        <h1 id="contact_heading">Let's Talk <span id="contact_heading_accent">Performance</span></h1>
+        <p id="contact_subtext">Have a question about a comparison, a partnership idea, or just want to say hello? Reach out - our team usually responds within 24 hours.</p>
+    </div>
+
+    <div id="contact_section">
+
+        <div id="contact_info">
+
+            <div class="info_card">
+                <div class="info_icon"><span aria-hidden="true">✉</span></div>
+                <div>
+                    <h3>Email</h3>
+                    <p>vishvrajsolanki944@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="info_card">
+                <div class="info_icon"><span aria-hidden="true">☎</span></div>
+                <div>
+                    <h3>Phone</h3>
+                    <p>+91 98765 43210</p>
+                </div>
+            </div>
+
+            <div class="info_card">
+                <div class="info_icon"><span aria-hidden="true">⌖</span></div>
+                <div>
+                    <h3>Location</h3>
+                    <p>Rajkot, Gujarat, India</p>
+                </div>
+            </div>
+
+            <div class="info_card">
+                <div class="info_icon"><span aria-hidden="true">◷</span></div>
+                <div>
+                    <h3>Hours</h3>
+                    <p>Mon &ndash; Sat, 10:00 AM &ndash; 7:00 PM IST</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="contact_form_wrapper">
+            <h2>Send us a message</h2>
+            <form id="contact_form" action="#" method="post">
+
+                <div class="form_row">
+                    <div class="form_group">
+                        <label for="cf_name">Name</label>
+                        <input type="text" id="cf_name" name="name" placeholder="Your full name" required>
+                    </div>
+                    <div class="form_group">
+                        <label for="cf_email">Email</label>
+                        <input type="email" id="cf_email" name="email" placeholder="you@example.com" required>
+                    </div>
+                </div>
+
+                <div class="form_row">
+                    <div class="form_group">
+                        <label for="cf_subject">Subject</label>
+                        <input type="text" id="cf_subject" name="subject" placeholder="What's this about?">
+                    </div>
+                </div>
+
+                <div class="form_row">
+                    <div class="form_group">
+                        <label for="cf_message">Message</label>
+                        <textarea id="cf_message" name="message" placeholder="Tell us more..." required></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" id="contact_submit">Send Message</button>
+                <p id="contact_status" class="form_status" role="status" aria-live="polite"></p>
+
+            </form>
+        </div>
+    </div>
+    <footer id="footer_home_page" class="site_footer">
+    <div class="site_footer_inner">
+        <div class="site_footer_top">
+            <div>
+                <a class="site_footer_brand" href="home_page.html">CarArena<span>.</span></a>
+                <p>Discover the machines. Compare the legends. Find your next drive.</p>
+            </div>
+            <a class="site_footer_cta" href="shop_page.html">Explore the collection <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <nav class="site_footer_columns" aria-label="Footer navigation">
+            <div><h2>Explore</h2><a href="shop_page.html">Shop all cars</a><a href="comparision_page.html">Compare cars</a></div>
+            <div><h2>CarArena</h2><a href="home_page.html">Home</a><a href="about_us(home).html">About us</a><a href="contact_us.html">Contact</a></div>
+            <div><h2>Your account</h2><a href="login_page.html">Sign in</a><a href="sign_up_page.html">Create an account</a></div>
+        </nav>
+        <div class="site_footer_bottom"><p>&copy; 2026 CarArena. All rights reserved.</p><span>Precision <i aria-hidden="true">&middot;</i> Power <i aria-hidden="true">&middot;</i> Pursuit</span></div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,200 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="home_page.css">
+<link rel="stylesheet" href="theme.css">
+    <script src="theme.js" defer></script>
+</head>
+
+<body class="body_home_page">
+    <section class="home_hero" aria-label="Featured cars from the CarArena collection">
+        <div class="home_hero_copy">
+            <p class="home_hero_eyebrow">PRECISION - POWER - PURSUIT</p>
+            <h1>Icons in <span>motion.</span></h1>
+            <p class="home_hero_intro">A rotating look at ten machines from the CarArena collection.</p>
+        </div>
+        <div class="hero_car_showcase" id="hero_car_showcase" aria-live="off">
+            <div class="hero_car_stage" id="hero_car_stage">
+                <a class="hero_car_image_link" href="shop_page.html#car-lamborghini-revuelto" aria-label="View this car in the shop">
+                    <img id="hero_car_image" src="Lamborghini Revuelto.webp" alt="Lamborghini Revuelto">
+                </a>
+                <div class="hero_car_caption">
+                    <span>CARARENA COLLECTION</span>
+                    <strong id="hero_car_name">Lamborghini Revuelto</strong>
+                </div>
+            </div>
+            <div class="hero_car_controls">
+                <span class="hero_car_count" id="hero_car_count">01 <i>/</i> 10</span>
+                <span class="hero_car_progress" aria-hidden="true"><i id="hero_car_progress"></i></span>
+                <button class="hero_car_toggle" id="hero_car_toggle" type="button" aria-label="Pause automatic slideshow">Pause</button>
+            </div>
+        </div>
+        <button class="home_hero_cta" id="explore_collection" type="button" aria-haspopup="dialog">Explore the collection <span aria-hidden="true">→</span></button>
+    </section>
+
+
+    <br><br>
+
+    <div id="navigation" class="header">
+        <div class="logo">
+             <a href="hero_home_page.png" id="h1_home_page" class="inline_gold_wide">
+            <h1>CarArena</h1>
+        </a>
+        </div>
+        <button class="menu_toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav">☰</button>
+        <nav class="nav_home_page nav" id="nav">
+
+
+            <a href="home_page.html" id="home_home_page" class="inline_gold_wide">Home</a>
+            <a href="about_us(home).html" id="aboutus_home_page">About Us</a>
+            <a href="shop_page.html" id="shop_page">Shop</a>
+            <a href="comparision_page.html" id="comparision_home_page">Comparision</a>
+            <a href="contact_us.html" id="contact_us_home_page">Contact us</a>
+            <a href="login_page.html" id="login_home_page">Login</a>
+        </nav>
+    </div>
+
+    <h2 id="h2_home_page">car companies</h2>
+    <div id="logo_section">
+
+        <div id="porsche">
+            <h3 id="porsche_h3_home_page">porsche</h3>
+
+            <img src="porsche-logo-2014.png" alt="" id="porsche_home_page">
+        </div>
+        <div id="lamborghini">
+            <h3 id="lamborghini_h3_home_page">lamborghini</h3>
+            <img src="lamborghini-logo-1998.png" alt="" id="lamborghini_home_page">
+        </div>
+        <div id="ferrari">
+            <h3 id="ferrari_h3_home_page">ferrari</h3>
+            <img src="ferrari-logo-2002-sf.png" alt="" id="ferrari_home_page">
+        </div>
+        <div id="buggati">
+            <h3 id="bugati_h3_home_page">buggati</h3>
+            <img src="bugatti-logo-2022.png" alt="" id="bugati_home_page">
+        </div>
+        <div id="bmw">
+            <h3 id="bmw_h3_home_page">BMW</h3>
+            <img src="bmw-logo-2020-1.png" alt="" id="bmw_home_page">
+        </div>
+        <div id="rr">
+            <h3 id="rr_h3_home_page">Rolls-Royce</h3>
+            <img src="rolls-royce-logo-2020.png" alt="" id="rr_home_page">
+        </div>
+        <div id="koenigsegg">
+            <h3 id="koenigsegg_h3_home_page">Koenigsegg</h3>
+            <img src="koenigsegg.png" alt="" id="koenigsegg_home_page">
+        </div>
+        <div id="pagani">
+            <h3 id="pagani_h3_home_page">Pagani</h3>
+            <img src="pagani-logo-2005.png" alt="" id="pagani_home_page">
+        </div>
+        <div id="mclaren">
+            <h3 id="McLaren_h3_home_page">McLaren</h3>
+            <img src="mclaren-logo-2018.png" alt="" id="mclaren_home_page">
+        </div>
+        <div id="maserati">
+            <h3 id="maserati_h3_home_page">Maserati</h3>
+            <img src="maserati-logo-2020.png" alt="" id="maserati_home_page">
+        </div>
+        <div id="aston">
+            <h3 id="aston_h3_home_page">Aston Martin</h3>
+            <img src="aston-martin-logo-2021.png" alt="" id="aston_home_page">
+        </div>
+        <div id="bentley">
+            <h3 id="bentley_h3_home_page">Bentley</h3>
+            <img src="bentley-logo-2025.png" alt="" id="bentley_home_page">
+        </div>
+    </div>
+
+    <dialog class="brand_dialog" id="brand_dialog" aria-labelledby="brand_dialog_title">
+        <article class="brand_dialog_card">
+            <button class="brand_dialog_close" type="button" aria-label="Close company details">&times;</button>
+            <div class="brand_dialog_mark"><img id="brand_dialog_logo" src="" alt=""></div>
+            <p class="brand_dialog_eyebrow">CARARENA BRAND PROFILE</p>
+            <h2 id="brand_dialog_title"></h2>
+            <p class="brand_dialog_description" id="brand_dialog_description"></p>
+            <div class="brand_dialog_rule"></div>
+            <p class="brand_dialog_label">FEATURED IN THE COLLECTION</p>
+            <div class="brand_dialog_models" id="brand_dialog_models"></div>
+            <a class="brand_dialog_link" href="shop_page.html">Explore the collection <span aria-hidden="true">→</span></a>
+        </article>
+    </dialog>
+
+
+    <div id="top_cars_home_page">
+   
+        <h4 id="luxurious_cars_home_page">Luxurious cars</h4>
+        <a href="shop_page.html#car-bmw-i7" aria-label="View BMW i7 in the shop"><img src="BMW i7.webp" alt="BMW i7" id="tc1_home_page"></a>
+      
+        <a href="shop_page.html#car-bentley-continental-gt" aria-label="View Bentley Continental GT in the shop"><img src="Bentley Continental GT.webp" alt="Bentley Continental GT" id="tc2_home_page"></a>
+    
+        <a href="shop_page.html#car-rolls-royce-ghost" aria-label="View Rolls-Royce Ghost in the shop"><img src="Rolls-Royce Ghost.webp" alt="Rolls-Royce Ghost" id="tc3_home_page"></a>
+      
+        <h4 id="performance_cars_home_page">Super cars</h4>
+      
+        <a href="shop_page.html#car-mclaren-p1" aria-label="View McLaren P1 in the shop"><img src="McLaren P1.webp" alt="McLaren P1" id="tc4_home_page"></a>
+        <a href="shop_page.html#car-mclaren-750s" aria-label="View McLaren 750S in the shop"><img src="McLaren 750S.webp" alt="McLaren 750S" id="tc5_home_page"></a>
+        <a href="shop_page.html#car-lamborghini-revuelto" aria-label="View Lamborghini Revuelto in the shop"><img src="Lamborghini Revuelto.webp" alt="Lamborghini Revuelto" id="tc6_home_page"></a>
+    </div>
+  
+    <div id="testimonial_home_page">
+        <h2 id="h2_testimonial_home_page">testimonials</h2>
+
+        <div id="testimonial_cards_home_page">
+
+            <div class="testimonial_card_home_page">
+                <img src="mickvidler.jpg" alt="" class="testimonial_img_home_page">
+                <p class="testimonial_text_home_page">"CarArena made comparing hypercars so easy. The site feels as
+                    premium as the cars it showcases."</p>
+                <h3 class="testimonial_name_home_page">Mick Vidler</h3>
+                <h5 class="testimonial_role_home_page">Automotive Enthusiast</h5>
+
+            </div>
+
+            <div class="testimonial_card_home_page">
+                <img src="jayleno.jpg" alt="" class="testimonial_img_home_page">
+                <p class="testimonial_text_home_page">"Finally a platform that treats luxury cars with the detail they
+                    deserve. Loved the comparison tool."</p>
+                <h3 class="testimonial_name_home_page">Jay Leno</h3>
+                <h5 class="testimonial_role_home_page">The Ultimate Historian</h5>
+            </div>
+
+            <div class="testimonial_card_home_page">
+                <img src="jerryseinfeld.jpg" alt="" class="testimonial_img_home_page">
+                <p class="testimonial_text_home_page">"Sleek design, real information, zero clutter. This is how a
+                    supercar showcase should look."</p>
+                <h3 class="testimonial_name_home_page">Jerry Seinfeld</h3>
+                <h5 class="testimonial_role_home_page">The Precision Purist</h5>
+            </div>
+
+        </div>
+    </div>
+    <footer id="footer_home_page" class="site_footer">
+    <div class="site_footer_inner">
+        <div class="site_footer_top">
+            <div>
+                <a class="site_footer_brand" href="home_page.html">CarArena<span>.</span></a>
+                <p>Discover the machines. Compare the legends. Find your next drive.</p>
+            </div>
+            <a class="site_footer_cta" href="shop_page.html">Explore the collection <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <nav class="site_footer_columns" aria-label="Footer navigation">
+            <div><h2>Explore</h2><a href="shop_page.html">Shop all cars</a><a href="comparision_page.html">Compare cars</a></div>
+            <div><h2>CarArena</h2><a href="home_page.html">Home</a><a href="about_us(home).html">About us</a><a href="contact_us.html">Contact</a></div>
+            <div><h2>Your account</h2><a href="login_page.html">Sign in</a><a href="sign_up_page.html">Create an account</a></div>
+        </nav>
+        <div class="site_footer_bottom"><p>&copy; 2026 CarArena. All rights reserved.</p><span>Precision <i aria-hidden="true">&middot;</i> Power <i aria-hidden="true">&middot;</i> Pursuit</span></div>
+    </div>
+</footer>
+
+    <script src="home_page.js" defer></script>
+</body>
+
+</html>

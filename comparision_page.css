@@ -1,0 +1,414 @@
+﻿.body_comparision_page {
+    background:
+        radial-gradient(ellipse at 12% 0%, rgba(94, 23, 39, 0.24), transparent 46%),
+        radial-gradient(ellipse at 88% 42%, rgba(37, 49, 68, 0.16), transparent 48%),
+        linear-gradient(135deg, #090a0d 0%, #141317 58%, #09090b 100%);
+    background-attachment: fixed;
+    animation: cararena-page-open 700ms ease both;
+}
+
+@keyframes cararena-page-open { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .body_comparision_page { animation: none; } }
+#navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+
+
+    background: rgba(15, 15, 18, 0.539);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    position: sticky;
+    top: 1rem;
+    z-index: 100;
+
+    padding: 0.8rem 2rem;
+    margin: 2rem auto 3rem;
+    width: 96%;
+
+    border-radius: 20px;
+    border: 1px solid rgba(255, 215, 0, 0.25);
+
+
+    box-shadow:
+        0 0 20px rgba(255, 215, 0, 0.08),
+        0 8px 24px rgba(0, 0, 0, 0.4);
+
+    transition: box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+
+#navigation:hover {
+    border-color: rgba(255, 215, 0, 0.45);
+    box-shadow:
+        0 0 30px rgba(255, 215, 0, 0.15),
+        0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+
+#cararena_logo_home_page:hover {
+    transform: scale(1.12) rotate(-3deg);
+    box-shadow: 0 0 18px rgba(255, 215, 0, 0.6);
+}
+
+
+.nav_home_page {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+
+#h1_home_page,
+#home_home_page,
+#aboutus_home_page,
+#shop_page,
+#login_home_page,
+#comparision_home_page,
+#contact_us_home_page {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    padding-bottom: 4px;
+    transition: color 0.3s ease, letter-spacing 0.3s ease;
+}
+
+
+#h1_home_page::after,
+#home_home_page::after,
+#shop_page::after,
+#aboutus_home_page::after,
+#login_home_page::after,
+#comparision_home_page::after,
+#contact_us_home_page::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: linear-gradient(90deg, #ff6b35, gold);
+    transition: width 0.35s ease;
+}
+
+
+#h1_home_page:hover,
+#home_home_page:hover,
+#aboutus_home_page:hover,
+#shop_page:hover,
+#login_home_page:hover,
+#comparision_home_page:hover,
+#contact_us_home_page:hover {
+    color: gold;
+    letter-spacing: 1px;
+}
+
+#h1_home_page:hover::after,
+#home_home_page:hover::after,
+#shop_page:hover::after,
+#aboutus_home_page:hover::after,
+#login_home_page:hover::after,
+#comparision_home_page:hover::after,
+#contact_us_home_page:hover::after {
+    width: 100%;
+}
+
+
+#comparision_hero {
+    padding: 60px 5% 40px 5%;
+    text-align: center;
+}
+
+#comparision_hero_small {
+    color: #ff4800;
+    letter-spacing: 3px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+#comparision_hero_main_txt {
+    color: #ffffff;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+#comparision_lead {
+    color: #aaaaaa;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+
+.comparison_section {
+    padding: 20px 5% 60px 5%;
+}
+
+
+.comparison_container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+.comparison_card {
+    position: relative;
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+    width: 400px;
+    padding: 25px;
+    text-align: center;
+}
+
+.comparison_card.is-loading::after {
+    content: "Loading car details...";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: grid;
+    place-content: center;
+    gap: 14px;
+    color: #f4f4f4;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    background: rgba(9, 10, 13, 0.82);
+    border-radius: inherit;
+    animation: comparison-loading-in 180ms ease both;
+}
+
+.comparison_card.is-loading::before {
+    content: "";
+    position: absolute;
+    z-index: 3;
+    top: 42%;
+    left: calc(50% - 16px);
+    width: 32px;
+    height: 32px;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+    border-top-color: #ff6b35;
+    border-radius: 50%;
+    animation: comparison-spinner 700ms linear infinite;
+}
+
+@keyframes comparison-spinner { to { transform: rotate(360deg); } }
+@keyframes comparison-loading-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+    .comparison_card.is-loading::before { animation-duration: 1.4s; }
+    .comparison_card.is-loading::after { animation: none; }
+}
+
+
+.comparison_selector {
+    margin-bottom: 20px;
+}
+
+.car_dropdown {
+    width: 100%;
+    padding: 12px;
+    background-color: #222;
+    color: white;
+    border: 1px solid #ff6b35;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    outline: none;
+    cursor: pointer;
+}
+
+
+.comparison_image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+
+.comparison_car_name {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ff6b35;
+    padding-bottom: 10px;
+}
+
+
+.comparison_specs_list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+.comparison_specs_list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+
+.spec_label {
+    color: #aaaaaa;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+.spec_value {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#footer_comparision_page {
+
+    background: #000;
+    padding: 40px 5%;
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 50px;
+}
+
+
+.body_comparision_page .footer_bottom_comparision_page p {
+    color: #777;
+    font-size: 14px;
+}
+
+.body_comparision_page #footer_brand_comparision_page {
+    color: #ff4800;
+    font-size: 24px;
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+}
+
+.logo {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.nav {
+    display: flex;
+    gap: 40px;
+}
+
+.nav a {
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.menu_toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: gold;
+    font-size: 30px;
+    cursor: pointer;
+}
+/* ================================
+   RESPONSIVE NAVIGATION
+   ================================ */
+
+.menu_toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: gold;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* ================================
+   MOBILE NAVIGATION
+   ================================ */
+
+@media (max-width: 768px) {
+
+    #navigation {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 12px 20px;
+        box-sizing: border-box;
+    }
+
+    .logo h1 {
+        margin: 0;
+        font-size: 30px;
+    }
+
+    /* Show hamburger */
+    .menu_toggle {
+        display: block;
+    }
+
+    /* Hide navigation */
+    .nav_home_page {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding-top: 15px;
+    }
+
+    .nav_home_page.active {
+        display: flex;
+    }
+
+    .nav_home_page a {
+        font-size: 16px;
+    }
+}
+
+
+.inline_gold_wide { color: gold; letter-spacing: 1px; }
+.comparison_specs_list li.spec_differs { border-color: rgba(226,184,93,.45); background: rgba(226,184,93,.07); }
+.comparison_specs_list li.spec_differs .spec_value::after { content: "Different"; display: block; margin-top: .2rem; color: #e2b85d; font-size: .62rem; letter-spacing: .08em; text-transform: uppercase; }
+.comparison_summary { min-height: 1.3em; margin: 0 0 1rem; color: #c9c5bb; text-align: center; }
+.recommendation_card {
+    max-width: 900px;
+    margin: 2.5rem auto 0;
+    padding: 2rem;
+    color: #f4f1e9;
+    background: linear-gradient(135deg, rgba(226,184,93,.12), rgba(255,255,255,.035));
+    border: 1px solid rgba(226,184,93,.38);
+    border-radius: 16px;
+}
+.recommendation_eyebrow { margin: 0 0 .5rem; color: #e2b85d; font-size: .75rem; letter-spacing: .18em; }
+#recommendation_title { margin: 0 0 1rem; font-size: 1.6rem; }
+#recommended_car_name { margin: 0 0 .5rem; color: #e2b85d; font-size: 1.35rem; }
+#recommendation_reason { color: #c9c5bb; line-height: 1.6; }
+.recommendation_details { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1.5rem; }
+.recommendation_details h4 { margin: 0 0 .6rem; }
+.recommendation_details ul { margin: 0; padding-left: 1.2rem; color: #c9c5bb; line-height: 1.8; }
+@media (max-width: 640px) {
+    .comparison_container { grid-template-columns: 1fr; }
+    .comparison_card { width: 100%; }
+    .recommendation_card { padding: 1.25rem; }
+    .recommendation_details { grid-template-columns: 1fr; gap: 1rem; }
+}

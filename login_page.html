@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in | CarArena</title>
+
+<link rel="stylesheet" href="login_page.css">
+    <link rel="stylesheet" href="theme.css">
+    <script src="theme.js" defer></script>
+    <script src="login_page.js" defer></script>
+</head>
+
+<body class="log_body">
+    <main class="login_layout">
+        <section class="login_brand" aria-label="About CarArena">
+            <a class="login_brand_mark" href="home_page.html" aria-label="CarArena home">
+                <img src="cararena.png" alt="">
+                <span>CarArena</span>
+            </a>
+            <p class="login_eyebrow">Precision - Power - Pursuit</p>
+            <h1>Great cars deserve a <span>closer look.</span></h1>
+            <p class="login_brand_copy">Sign in to continue exploring the machines, marques, and details that make driving extraordinary.</p>
+            <div class="login_brand_links" aria-label="Explore CarArena">
+                <span>Discover</span>
+                <span>Compare</span>
+                <span>Explore</span>
+            </div>
+        </section>
+
+        <form action="home_page.html" method="get" class="Login" id="login_form" novalidate>
+            <div class="login_form_heading">
+                <p class="login_eyebrow">Welcome back</p>
+                <h2 class="log">Sign in</h2>
+                <p class="login_subheading">Enter your details to continue to CarArena.</p>
+            </div>
+
+            <div class="login_field">
+                <label for="email">Email address</label>
+                <input type="email" name="email" id="email" placeholder="you@example.com" autocomplete="email" aria-describedby="email_error" pattern="[A-Za-z0-9._]+@[A-Za-z0-9.]+\.(com|in|org|net|edu|gov|co|io|app|dev)" title="Use a valid email address ending in a supported domain such as .com, .in, .org, or .net" required>
+                <span class="field_message" id="email_error" aria-live="polite"></span>
+            </div>
+
+            <div class="login_field">
+                <label for="password_log">Password</label>
+                <div class="login_password_control">
+                    <input type="password" name="password" id="password_log" placeholder="Enter your password" autocomplete="current-password" aria-describedby="password_error" minlength="8" pattern="(?=.*_)[A-Za-z0-9_]{8,}" title="Use at least 8 characters, including one underscore (_). Only letters, numbers, and underscores are allowed." required>
+                    <button type="button" id="toggle_password" aria-label="Show password" aria-pressed="false">Show</button>
+                </div>
+                <span class="field_message" id="password_error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" id="goto_homepage">Continue</button>
+            <a href="sign_in_with_mobile.html" class="auth_secondary">Sign in with mobile number</a>
+            <p class="login_signup_prompt">New to CarArena? <a href="sign_up_page.html" class="log_page_link">Create an account</a></p>
+        </form>
+    </main>
+
+    
+<footer id="footer_home_page" class="site_footer">
+    <div class="site_footer_inner">
+        <div class="site_footer_top">
+            <div>
+                <a class="site_footer_brand" href="home_page.html">CarArena<span>.</span></a>
+                <p>Discover the machines. Compare the legends. Find your next drive.</p>
+            </div>
+            <a class="site_footer_cta" href="shop_page.html">Explore the collection <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <nav class="site_footer_columns" aria-label="Footer navigation">
+            <div><h2>Explore</h2><a href="shop_page.html">Shop all cars</a><a href="comparision_page.html">Compare cars</a></div>
+            <div><h2>CarArena</h2><a href="home_page.html">Home</a><a href="about_us(home).html">About us</a><a href="contact_us.html">Contact</a></div>
+            <div><h2>Your account</h2><a href="login_page.html">Sign in</a><a href="sign_up_page.html">Create an account</a></div>
+        </nav>
+        <div class="site_footer_bottom"><p>&copy; 2026 CarArena. All rights reserved.</p><span>Precision <i aria-hidden="true">&middot;</i> Power <i aria-hidden="true">&middot;</i> Pursuit</span></div>
+    </div>
+</footer>
+</body>
+
+</html>

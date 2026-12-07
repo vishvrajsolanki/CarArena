@@ -1,0 +1,972 @@
+﻿
+@property --page-tint {
+    syntax: "<color>";
+    inherits: true;
+    initial-value: #15171c;
+}
+
+:root {
+    transition: --page-tint 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :root { transition: none; }
+}
+
+#tag_line_1_home_page {
+    position: absolute;
+    margin: 0;
+    left: 50%;
+    top: 38%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+    font-size: clamp(16px, 2vw, 28px);
+}
+
+#head_line_1 {
+    position: absolute;
+    margin: 0;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+    font-size: clamp(30px, 5vw, 65px);
+}
+
+
+.home_hero {
+    position: relative;
+    overflow: hidden;
+    min-height: 780px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.8rem;
+    padding: 4rem 1.5rem 2rem;
+    color: #f7f5f1;
+    background: radial-gradient(ellipse at 50% 60%, rgba(151, 99, 28, 0.2), transparent 42%), #090a0d;
+}
+
+.home_hero_copy {
+    position: relative;
+    z-index: 1;
+    width: min(760px, 100%);
+    margin: 0 auto;
+    padding: 0 1rem;
+    text-align: center;
+    animation: cararena-hero-enter 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.home_hero_eyebrow {
+    margin: 0 0 0.75rem;
+    color: #e2b85d;
+    font: 600 0.78rem/1.4 "Trebuchet MS", Arial, sans-serif;
+    letter-spacing: 0.24em;
+}
+
+.home_hero_copy h1 {
+    max-width: 760px;
+    margin: 0;
+    font: 500 clamp(2.8rem, 6vw, 5.5rem)/0.98 "Trebuchet MS", Arial, sans-serif;
+    letter-spacing: -0.055em;
+}
+
+.home_hero_copy h1 span { color: #e2b85d; }
+
+.home_hero_intro {
+    max-width: 540px;
+    margin: 1rem auto 0;
+    color: rgba(247, 245, 241, 0.78);
+    font: 400 clamp(1rem, 1.5vw, 1.2rem)/1.6 "Trebuchet MS", Arial, sans-serif;
+}
+
+.home_hero_cta {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 1.4rem;
+    padding: 0.95rem 1.2rem;
+    border: 1px solid rgba(226, 184, 93, 0.72);
+    background: transparent;
+    color: #f7f5f1;
+    font: 600 0.9rem/1 "Trebuchet MS", Arial, sans-serif;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 200ms ease, color 200ms ease;
+}
+
+.home_hero_cta:hover { background: #e2b85d; color: #111; }
+.home_hero_cta span { font-size: 1.2rem; }
+
+
+.hero_car_showcase {
+    position: relative;
+    z-index: 1;
+    width: min(940px, 100%);
+    margin: 0 auto;
+}
+
+.hero_car_stage {
+    position: relative;
+    width: 100%;
+    height: clamp(320px, 43vw, 490px);
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    background: radial-gradient(ellipse at center, #303035, #121316 70%);
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.36);
+}
+
+.hero_car_stage::before,
+.hero_car_stage::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.hero_car_stage::before {
+    z-index: -1;
+    background: var(--hero-image) center / cover no-repeat;
+    filter: blur(34px) brightness(0.35);
+    transform: scale(1.12);
+    opacity: 0.72;
+}
+
+.hero_car_stage::after {
+    z-index: 1;
+    background: linear-gradient(0deg, rgba(5, 6, 8, 0.82), transparent 40%, rgba(5, 6, 8, 0.05));
+}
+
+.hero_car_image_link {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.hero_car_stage img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: drop-shadow(0 18px 28px rgba(0, 0, 0, 0.55));
+    transition: opacity 420ms ease, transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero_car_stage img.is-switching {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+}
+
+.hero_car_caption {
+    position: absolute;
+    z-index: 2;
+    left: clamp(1rem, 4vw, 2.5rem);
+    bottom: clamp(1rem, 4vw, 2rem);
+    display: grid;
+    gap: 0.45rem;
+    text-shadow: 0 2px 14px #000;
+}
+
+.hero_car_caption span {
+    color: #e2b85d;
+    font: 600 0.65rem/1.2 "Trebuchet MS", Arial, sans-serif;
+    letter-spacing: 0.2em;
+}
+
+.hero_car_caption strong {
+    color: #fff;
+    font: 500 clamp(1.2rem, 3vw, 2rem)/1.1 "Trebuchet MS", Arial, sans-serif;
+}
+
+.hero_car_controls {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: min(420px, 100%);
+    margin: 1rem auto 0;
+}
+
+.hero_car_count {
+    color: #f5f1e9;
+    font: 600 0.75rem/1 "Trebuchet MS", Arial, sans-serif;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+}
+
+.hero_car_count i { color: rgba(255, 255, 255, 0.36); font-style: normal; }
+
+.hero_car_progress {
+    height: 2px;
+    flex: 1;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.hero_car_progress i {
+    display: block;
+    width: 10%;
+    height: 100%;
+    background: #e2b85d;
+    transition: width 420ms ease;
+}
+
+.hero_car_toggle {
+    padding: 0.4rem 0.2rem 0.4rem 0.8rem;
+    color: rgba(255, 255, 255, 0.8);
+    font: 600 0.72rem/1 "Trebuchet MS", Arial, sans-serif;
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.hero_car_toggle:hover { color: #e2b85d; }
+
+@media (prefers-reduced-motion: reduce) {
+    .hero_car_stage img, .hero_car_progress i { transition: none; }
+}
+
+@media (max-width: 900px) {
+    .home_hero { min-height: 0; padding: 5rem 1.5rem 2.5rem; }
+    .hero_car_stage { height: clamp(320px, 55vw, 460px); }
+}
+
+@media (max-width: 600px) {
+    .home_hero { padding: 4rem 1rem 2rem; }
+    .hero_car_stage { height: 380px; border-radius: 14px; }
+    .hero_car_caption { left: 1rem; bottom: 1rem; }
+    .hero_car_controls { gap: 0.6rem; }
+    .home_hero_eyebrow { font-size: 0.68rem; letter-spacing: 0.16em; }
+}
+
+.div_main_home_page {
+    position: absolute;
+    margin-top: 21.5cm;
+}
+
+
+.body_home_page {
+    background:
+        radial-gradient(ellipse at 12% 0%, color-mix(in srgb, var(--page-tint, #15171c) 24%, transparent), transparent 46%),
+        radial-gradient(ellipse at 88% 42%, color-mix(in srgb, var(--page-tint, #15171c) 16%, transparent), transparent 48%),
+        linear-gradient(135deg, var(--page-tint, #15171c) 0%, color-mix(in srgb, var(--page-tint, #15171c) 90%, white 10%) 58%, var(--page-tint, #15171c) 100%);
+    background-attachment: fixed;
+    transition: --page-tint 900ms cubic-bezier(0.22, 1, 0.36, 1), background-color 900ms ease;
+    animation: cararena-page-open 700ms ease both;
+}
+
+@keyframes cararena-page-open {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .body_home_page { animation: none; }
+    .body_home_page { transition: none; }
+}
+
+@keyframes cararena-hero-enter {
+    from { opacity: 0.55; transform: scale(1.025); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+#navigation {
+    animation: cararena-nav-enter 750ms 100ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cararena-nav-enter {
+    from { opacity: 0; transform: translate(-14px, 8px); }
+    to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #navigation { animation: none; }
+}
+
+#navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+
+
+    background: rgba(15, 15, 18, 0.539);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    position: sticky;
+    top: 1rem;
+    z-index: 100;
+
+    padding: 0.8rem 2rem;
+    margin: 2rem auto 3rem;
+    width: 96%;
+
+    border-radius: 20px;
+    border: 1px solid rgba(255, 215, 0, 0.25);
+
+
+    box-shadow:
+        0 0 20px rgba(255, 215, 0, 0.08),
+        0 8px 24px rgba(0, 0, 0, 0.4);
+
+    transition: box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+
+#navigation:hover {
+    border-color: rgba(255, 215, 0, 0.45);
+    box-shadow:
+        0 0 30px rgba(255, 215, 0, 0.15),
+        0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+
+#cararena_logo_home_page:hover {
+    transform: scale(1.12) rotate(-3deg);
+    box-shadow: 0 0 18px rgba(255, 215, 0, 0.6);
+}
+
+
+.nav_home_page {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+
+#h1_home_page,
+#home_home_page,
+#aboutus_home_page,
+#shop_page,
+#login_home_page,
+#comparision_home_page,
+#contact_us_home_page {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    padding-bottom: 4px;
+    transition: color 0.3s ease, letter-spacing 0.3s ease;
+}
+
+
+#h1_home_page::after,
+#home_home_page::after,
+#shop_page::after,
+#aboutus_home_page::after,
+#login_home_page::after,
+#comparision_home_page::after,
+#contact_us_home_page::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: linear-gradient(90deg, #ff6b35, gold);
+    transition: width 0.35s ease;
+}
+
+
+#h1_home_page:hover,
+#home_home_page:hover,
+#aboutus_home_page:hover,
+#shop_page:hover,
+#login_home_page:hover,
+#comparision_home_page:hover,
+#contact_us_home_page:hover {
+    color: gold;
+    letter-spacing: 1px;
+}
+
+#h1_home_page:hover::after,
+#home_home_page:hover::after,
+#shop_page:hover::after,
+#aboutus_home_page:hover::after,
+#login_home_page:hover::after,
+#comparision_home_page:hover::after,
+#contact_us_home_page:hover::after {
+    width: 100%;
+}
+
+#h2_home_page {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: rgb(192, 174, 174);
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    margin: 4rem 0 3rem;
+}
+
+.body_home_page.theme-companies #h2_home_page {
+    color: #292b2f;
+}
+
+.body_home_page.theme-companies #logo_section > div {
+    background: rgba(22, 24, 28, 0.035);
+    border-color: rgba(22, 24, 28, 0.12);
+}
+
+.body_home_page.theme-companies #logo_section h3 {
+    color: #292b2f;
+}
+
+
+#logo_section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.8rem;
+    max-width: 1100px;
+    margin: 0 auto 3rem;
+    padding: 0 5%;
+}
+
+
+#porsche,
+#lamborghini,
+#ferrari,
+#buggati,
+#bmw,
+#rr,
+#pagani,
+#mclaren,
+#koenigsegg,
+#maserati,
+#aston,
+#bentley {
+    position: relative;
+    isolation: isolate;
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    text-align: center;
+    padding: 1.8rem 1rem;
+    transition: transform 0.4s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+#logo_section > div::before {
+    content: "";
+    position: absolute;
+    z-index: 1;
+    inset: -2px;
+    padding: 2px;
+    border-radius: inherit;
+    background: conic-gradient(from var(--neon-angle, 0deg), transparent 0 72%, #cc9149 82%, #ffe3a3 88%, #cc9149 94%, transparent 100%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+    animation: company-neon-spin 8s linear infinite;
+}
+
+@property --neon-angle {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+@keyframes company-neon-spin {
+    to { --neon-angle: 360deg; }
+}
+
+
+#porsche h3,
+#lamborghini h3,
+#ferrari h3,
+#buggati h3,
+#bmw h3,
+#rr h3,
+#pagani h3,
+#mclaren h3,
+#koenigsegg h3,
+#maserati h3,
+#aston h3,
+#bentley h3 {
+    color: #e5e5e5;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 0.85rem;
+    margin-top: 1rem;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    transition: color 0.4s ease;
+}
+
+
+#bugati_home_page,
+#porsche_home_page,
+#lamborghini_home_page,
+#ferrari_home_page,
+#bmw_home_page,
+#rr_home_page,
+#pagani_home_page,
+#mclaren_home_page,
+#koenigsegg_home_page,
+#maserati_home_page,
+#aston_home_page,
+#bentley_home_page {
+    width: 100%;
+    max-width: 160px;
+    height: 100px;
+    object-fit: contain;
+    filter: grayscale(40%) brightness(1.1);
+    transition: filter 0.4s ease, transform 0.4s ease;
+}
+
+
+#porsche:hover,
+#lamborghini:hover,
+#ferrari:hover,
+#buggati:hover,
+#bmw:hover,
+#rr:hover,
+#pagani:hover,
+#mclaren:hover,
+#koenigsegg:hover,
+#maserati:hover,
+#aston:hover,
+#bentley:hover {
+    transform: translateY(-8px);
+    border-color: rgba(255, 215, 0, 0.4);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.5), 0 0 24px rgba(255, 180, 0, 0.15);
+}
+
+#porsche:hover h3,
+#lamborghini:hover h3,
+#ferrari:hover h3,
+#buggati:hover h3,
+#bmw:hover h3,
+#rr:hover h3,
+#pagani:hover h3,
+#mclaren:hover h3,
+#koenigsegg:hover h3,
+#maserati:hover h3,
+#aston:hover h3,
+#bentley:hover h3 {
+    color: #ff6b35;
+}
+
+#porsche:hover img,
+#lamborghini:hover img,
+#ferrari:hover img,
+#buggati:hover img,
+#bmw:hover img,
+#rr:hover img,
+#pagani:hover img,
+#mclaren:hover img,
+#koenigsegg:hover img,
+#maserati:hover img,
+#aston:hover img,
+#bentley:hover img {
+    filter: grayscale(0%) brightness(1);
+    transform: scale(1.08);
+}
+
+#top_cars_home_page {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    padding: 5rem 5%;
+    max-width: 1100px;
+    margin: 0 auto;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+
+#luxurious_cars_home_page,
+#performance_cars_home_page {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: clamp(1.3rem, 3vw, 1.6rem);
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: rgb(192, 174, 174);
+    margin-top: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#luxurious_cars_home_page {
+    margin-top: 0;
+}
+
+
+#top_cars_home_page img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+    filter: brightness(0.92);
+    transition: transform 0.45s ease, box-shadow 0.45s ease, filter 0.45s ease;
+}
+
+
+#top_cars_home_page img:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 30px rgba(255, 107, 53, 0.25);
+    filter: brightness(1);
+}
+
+
+#tc1_home_page,
+#tc2_home_page,
+#tc3_home_page,
+#tc4_home_page,
+#tc5_home_page,
+#tc6_home_page {
+    border-top: none;
+    box-shadow: 0 4px 0 0 #ff6b35, 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+#testimonial_home_page {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+
+#h2_testimonial_home_page {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+    color: rgb(192, 174, 174);
+}
+
+
+#testimonial_cards_home_page {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+
+.testimonial_card_home_page {
+    background: #111;
+    color: #fff;
+    border-radius: 12px;
+    padding: 30px;
+    width: 280px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+
+.testimonial_img_home_page {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+
+.testimonial_text_home_page {
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+
+.testimonial_name_home_page {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+
+.testimonial_role_home_page {
+    font-weight: 300;
+    color: #aaa;
+    margin: 5px 0 0;
+}
+
+
+.testimonial_card_home_page:hover {
+    transition: 0.35s;
+    transform: scale(1.05);
+    box-shadow: 0 12px 28px rgba(255, 107, 53, 0.3);
+}
+
+#footer_home_page {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(2.5rem, 7vw, 5rem) max(5%, calc((100% - 1120px) / 2)) 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #f4f2ed;
+    background: radial-gradient(ellipse at 12% 0, rgba(226, 184, 93, 0.11), transparent 32%), #0b0c0f;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+#footer_home_page a { color: inherit; text-decoration: none; }
+
+.footer_top_home_page {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 0.35rem 2rem;
+    padding-bottom: 2.5rem;
+}
+
+.footer_brand_home_page { grid-column: 1; grid-row: 1; width: fit-content; font: 600 clamp(1.8rem, 4vw, 2.6rem)/1 "Trebuchet MS", Arial, sans-serif; letter-spacing: -0.04em; }
+.footer_brand_home_page span { color: #e2b85d; }
+.footer_top_home_page p { grid-column: 1; grid-row: 2; margin: 0; color: #96979c; font: 400 0.95rem/1.6 "Trebuchet MS", Arial, sans-serif; }
+.footer_back_top_home_page { grid-column: 2; grid-row: 1 / span 2; display: inline-flex; align-items: center; gap: 0.7rem; padding: 0.75rem 0.95rem; border: 1px solid rgba(255,255,255,.14); border-radius: 999px; color: #dedee0 !important; font-size: 0.82rem; transition: border-color .2s, color .2s; }
+.footer_back_top_home_page:hover { border-color: #e2b85d; color: #e2b85d !important; }
+
+#footer_columns_home_page {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    text-align: left;
+    padding: 2.25rem 0 2.75rem;
+    border-top: 1px solid rgba(255,255,255,.1);
+}
+
+.footer_col_home_page h2 { margin: 0 0 1rem; color: #e2b85d; font: 600 0.72rem/1.3 "Trebuchet MS", Arial, sans-serif; letter-spacing: .16em; text-transform: uppercase; }
+.footer_col_home_page .link_about_us {
+    display: block;
+    width: fit-content;
+    margin: 0 0 .7rem;
+    color: #c4c4c8;
+    font-size: .92rem;
+    transition: color .2s;
+}
+.footer_col_home_page .link_about_us:hover { color: #e2b85d; }
+
+#footer_bottom_home_page {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(255,255,255,.1);
+    color: #85868c;
+    font-size: .78rem;
+}
+#footer_bottom_home_page p { margin: 0; }
+#footer_bottom_home_page span { color: #b1a88f; }
+#footer_bottom_home_page i { padding: 0 .3rem; color: #e2b85d; font-style: normal; }
+
+@media (max-width: 600px) {
+    .footer_top_home_page { grid-template-columns: 1fr auto; }
+    .footer_brand_home_page { grid-row: auto; }
+    .footer_top_home_page p { grid-column: 1 / -1; }
+    .footer_back_top_home_page { grid-column: 2; grid-row: 1; }
+    #footer_columns_home_page { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 1rem; }
+}
+
+@media (max-width: 380px) {
+    #footer_bottom_home_page { align-items: flex-start; flex-direction: column; }
+}
+
+
+/* responsiveness */
+
+.menu_toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: gold;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+
+    .header {
+        padding: 20px 25px;
+    }
+
+    .nav {
+        gap: 20px;
+    }
+
+    .nav a {
+        font-size: 16px;
+    }
+}
+
+
+/* Mobile */
+@media (max-width: 600px) {
+
+    .header {
+        padding: 15px 20px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+    .menu_toggle {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding-top: 20px;
+    }
+
+    .nav.active {
+        display: flex;
+    }
+
+    .nav a {
+        font-size: 17px;
+    }
+}
+
+
+/* Small Mobile */
+@media (max-width: 400px) {
+
+    .header {
+        padding: 12px 15px;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    .menu_toggle {
+        font-size: 26px;
+    }
+
+    .nav {
+        gap: 16px;
+    }
+
+    .nav a {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    #tag_line_1_home_page {
+        top: 38%;
+        width: 90%;
+        font-size: clamp(14px, 4vw, 20px);
+    }
+
+    #head_line_1 {
+        top: 50%;
+        width: 92%;
+        font-size: clamp(28px, 9vw, 45px);
+        line-height: 1.1;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    #tag_line_1_home_page {
+        top: 36%;
+        width: 94%;
+        font-size: 14px;
+    }
+
+    #head_line_1 {
+        top: 48%;
+        width: 94%;
+        font-size: 30px;
+        line-height: 1.1;
+    }
+
+}
+
+/* Centered company profile dialog */
+#logo_section > div { cursor: pointer; }
+#logo_section > div:focus-visible { outline: 2px solid #e2b85d; outline-offset: 4px; }
+
+.brand_dialog {
+    width: min(560px, calc(100% - 2rem));
+    max-width: none;
+    padding: 0;
+    overflow: visible;
+    border: 1px solid rgba(226, 184, 93, 0.35);
+    border-radius: 22px;
+    color: #f7f5f1;
+    background: transparent;
+}
+
+.brand_dialog::backdrop {
+    background: rgba(5, 6, 8, 0.76);
+    backdrop-filter: blur(8px);
+    animation: brand-backdrop-in 220ms ease both;
+}
+
+.brand_dialog[open] .brand_dialog_card { animation: brand-card-in 520ms cubic-bezier(.16, 1, .3, 1) both; }
+
+.brand_dialog_card {
+    position: relative;
+    padding: clamp(1.5rem, 5vw, 2.5rem);
+    border-radius: inherit;
+    text-align: center;
+    background: radial-gradient(ellipse at 50% 0, rgba(226, 184, 93, 0.13), transparent 45%), #17191e;
+    box-shadow: 0 30px 100px rgba(0, 0, 0, 0.55);
+}
+
+.brand_dialog_close {
+    position: absolute;
+    top: 0.8rem;
+    right: 0.9rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    color: #eee;
+    background: rgba(255, 255, 255, 0.06);
+    font: 300 1.7rem/1 Arial, sans-serif;
+    cursor: pointer;
+    transition: background 180ms ease, transform 180ms ease;
+}
+
+.brand_dialog_close:hover { background: rgba(226, 184, 93, 0.2); transform: rotate(90deg); }
+.brand_dialog_mark { display: grid; place-items: center; height: 100px; margin: 0 auto 1rem; }
+.brand_dialog_mark img { max-width: min(190px, 55vw); max-height: 90px; object-fit: contain; filter: brightness(1.1); }
+.brand_dialog_eyebrow, .brand_dialog_label { color: #e2b85d; font: 600 0.68rem/1.4 "Trebuchet MS", Arial, sans-serif; letter-spacing: 0.2em; }
+.brand_dialog_eyebrow { margin: 0 0 0.55rem; }
+.brand_dialog_card h2 { margin: 0; font: 500 clamp(2rem, 7vw, 3rem)/1.1 "Trebuchet MS", Arial, sans-serif; }
+.brand_dialog_description { max-width: 420px; margin: 1rem auto 1.3rem; color: rgba(247, 245, 241, 0.75); font: 400 1rem/1.65 "Trebuchet MS", Arial, sans-serif; }
+.brand_dialog_rule { height: 1px; margin: 0 auto 1.2rem; max-width: 380px; background: linear-gradient(90deg, transparent, rgba(226, 184, 93, 0.55), transparent); }
+.brand_dialog_label { margin: 0 0 0.8rem; }
+.brand_dialog_models { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.55rem; }
+.brand_dialog_models span { padding: 0.55rem 0.8rem; border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 999px; color: rgba(255, 255, 255, 0.86); background: rgba(255, 255, 255, 0.04); font: 500 0.82rem/1 "Trebuchet MS", Arial, sans-serif; }
+.brand_dialog_link { display: inline-flex; align-items: center; gap: 1rem; margin-top: 1.5rem; padding: 0.9rem 1.1rem; border: 1px solid rgba(226, 184, 93, 0.65); color: #f7f5f1; font: 600 0.85rem/1 "Trebuchet MS", Arial, sans-serif; text-decoration: none; transition: color 180ms ease, background 180ms ease; }
+.brand_dialog_link:hover { color: #111; background: #e2b85d; }
+.brand_dialog:focus-visible, .brand_dialog_close:focus-visible, .brand_dialog_link:focus-visible { outline: 2px solid #e2b85d; outline-offset: 4px; }
+
+@keyframes brand-card-in { from { opacity: 0; transform: translateY(22px) scale(0.96); filter: blur(8px); } to { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); } }
+@keyframes brand-backdrop-in { from { opacity: 0; } to { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+    #logo_section > div::before { animation: none; }
+    .brand_dialog::backdrop, .brand_dialog[open] .brand_dialog_card { animation: none; }
+    .brand_dialog_close, .brand_dialog_link { transition: none; }
+}
+
+
+.inline_gold_wide { color: gold; letter-spacing: 1px; }
+.home-reveal { opacity: 0; transform: translateY(12px); transition: opacity 650ms cubic-bezier(.22, 1, .36, 1), transform 650ms cubic-bezier(.22, 1, .36, 1); }
+.home-reveal.is-visible { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) { .home-reveal { opacity: 1; transform: none; transition: none; } }

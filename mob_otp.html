@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enter verification code | CarArena</title>
+
+<link rel="stylesheet" href="login_page.css">
+    <link rel="stylesheet" href="theme.css">
+    <script src="theme.js" defer></script>
+    <script src="mob_otp.js" defer></script>
+</head>
+<body class="log_body">
+    <main class="login_layout">
+        <section class="login_brand" aria-label="About CarArena">
+            <a class="login_brand_mark" href="home_page.html" aria-label="CarArena home">
+                <img src="cararena.png" alt="">
+                <span>CarArena</span>
+            </a>
+            <p class="login_eyebrow">Mobile sign-in</p>
+            <h1>Verify your number to <span>sign in.</span></h1>
+            <p class="login_brand_copy">Enter the one-time code sent to your registered mobile number.</p>
+        </section>
+
+        <section class="Login" aria-labelledby="otp_title">
+            <a href="sign_in_with_mobile.html" class="auth_back">← <span>Change mobile number</span></a>
+            <div class="login_form_heading">
+                <p class="login_eyebrow">Sign-in verification</p>
+                <h2 class="log" id="otp_title">Enter verification code</h2>
+                <p class="login_subheading">For this demo, use the code 123456.</p>
+            </div>
+                <form id="otp_form" action="home_page.html" method="get" novalidate>
+                <div class="login_field">
+                    <label for="otp_ip">Verification code</label>
+                    <input type="text" id="otp_ip" placeholder="Enter 6-digit code" inputmode="numeric" autocomplete="one-time-code" aria-describedby="otp_error" pattern="[0-9]{6}" maxlength="6" required>
+                    <span class="field_message" id="otp_error" aria-live="polite"></span>
+                </div>
+                <button type="submit" id="otp_enter">Continue</button>
+            </form>
+        </section>
+    </main>
+    
+<footer id="footer_home_page" class="site_footer">
+    <div class="site_footer_inner">
+        <div class="site_footer_top">
+            <div>
+                <a class="site_footer_brand" href="home_page.html">CarArena<span>.</span></a>
+                <p>Discover the machines. Compare the legends. Find your next drive.</p>
+            </div>
+            <a class="site_footer_cta" href="shop_page.html">Explore the collection <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <nav class="site_footer_columns" aria-label="Footer navigation">
+            <div><h2>Explore</h2><a href="shop_page.html">Shop all cars</a><a href="comparision_page.html">Compare cars</a></div>
+            <div><h2>CarArena</h2><a href="home_page.html">Home</a><a href="about_us(home).html">About us</a><a href="contact_us.html">Contact</a></div>
+            <div><h2>Your account</h2><a href="login_page.html">Sign in</a><a href="sign_up_page.html">Create an account</a></div>
+        </nav>
+        <div class="site_footer_bottom"><p>&copy; 2026 CarArena. All rights reserved.</p><span>Precision <i aria-hidden="true">&middot;</i> Power <i aria-hidden="true">&middot;</i> Pursuit</span></div>
+    </div>
+</footer>
+</body>
+</html>

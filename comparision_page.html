@@ -1,0 +1,180 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarArena | Compare Cars</title>
+    <!-- Links to your basic level stylesheet -->
+    <link rel="stylesheet" href="comparision_page.css">
+<link rel="stylesheet" href="theme.css">
+    <script src="theme.js" defer></script>
+</head>
+<body class="body_home_page body_comparision_page">
+
+    <!--  NAVIGATION  -->
+   <!-- NAVIGATION -->
+<div id="navigation" class="header">
+
+    <div class="logo">
+        <a href="home_page.html" id="h1_home_page" class="inline_gold_wide">
+            <h1>CarArena</h1>
+        </a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button class="menu_toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav">☰</button>
+
+    <nav class="nav_home_page nav" id="nav">
+
+        <a href="home_page.html" id="home_home_page">
+            Home
+        </a>
+
+        <a href="about_us(home).html" id="aboutus_home_page">
+            About Us
+        </a>
+
+        <a href="shop_page.html" id="shop_page">
+            Shop
+        </a>
+
+        <a href="comparision_page.html"
+           id="comparision_home_page" class="inline_gold_wide">
+            Comparision
+        </a>
+
+        <a href="contact_us.html" id="contact_us_home_page">
+            Contact us
+        </a>
+
+        <a href="login_page.html" id="login_home_page">
+            Login
+        </a>
+
+    </nav>
+
+</div>
+
+    <!--  HERO SECTION  -->
+    <section id="comparision_hero">
+        <p id="comparision_hero_small">HEAD-TO-HEAD</p>
+        <h1 id="comparision_hero_main_txt">COMPARE PERFORMANCE</h1>
+        <p id="comparision_lead">Put the world's greatest cars side-by-side and see how they stack up in power, speed, and engineering.</p>
+    </section>
+
+    <!--  COMPARISON AREA  -->
+    <section class="comparison_section">
+        <p class="comparison_summary" id="comparison_summary" role="status" aria-live="polite"></p>
+        
+       
+        <div class="comparison_container">
+            
+            <!-- ====== CAR 1 ====== -->
+            <div class="comparison_card">
+                
+                <!-- Dropdown to select a car -->
+                <div class="comparison_selector">
+                    <select class="car_dropdown" aria-label="Choose first car to compare"></select>
+                </div>
+
+                <!-- Car Image -->
+                <img src="Porsche 911 GT3 RS.avif" alt="Car 1" class="comparison_image">
+                
+                <!-- Car Specs List -->
+                <h3 class="comparison_car_name">Porsche 911 GT3 RS</h3>
+                <ul class="comparison_specs_list">
+                    <li>
+                        <span class="spec_label">Engine</span>
+                        <span class="spec_value">4.0L Flat-6</span>
+                    </li>
+                    <li>
+                        <span class="spec_label">Power</span>
+                        <span class="spec_value">518 HP</span>
+                    </li>
+                    <li>
+                        <span class="spec_label">0-100 KM/H</span>
+                        <span class="spec_value">3.2s</span>
+                    </li>
+                    <li>
+                        <span class="spec_label">Top Speed</span>
+                        <span class="spec_value">296 KM/H</span>
+                    </li>
+                    <li>
+                        <span class="spec_label">Starting Price</span>
+                        <span class="spec_value">$241,300</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- ====== CAR 2 (RIGHT SIDE) ====== -->
+            <div class="comparison_card">
+                
+                <!-- Dropdown to select a car -->
+                <div class="comparison_selector">
+                    <select class="car_dropdown" aria-label="Choose second car to compare"></select>
+                </div>
+
+                <!-- Car Image -->
+                <img src="Ferrari SF90 XX.avif" alt="Car 2" class="comparison_image">
+                
+                <!-- Car Specs List -->
+                <h3 class="comparison_car_name">Ferrari SF90 XX</h3>
+                <ul class="comparison_specs_list">
+                    <li>
+                        <span class="spec_label">Engine</span>
+                        <span class="spec_value">4.0L Twin-Turbo V8 Hybrid</span>
+                    </li>
+                    <li>
+                        <span class="spec_label">Power</span>
+                        <span class="spec_value">1,016 HP</span>
+                    </li>
+                    <li>
+                        <span class="spec_label">0-100 KM/H</span>
+                        <span class="spec_value">2.3s</span>
+                    </li>
+                    <li>
+                        <span class="spec_label">Top Speed</span>
+                        <span class="spec_value">320 KM/H</span>
+                    </li>
+                    <li>
+                        <span class="spec_label">Starting Price</span>
+                        <span class="spec_value">$890,000</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+        <section class="recommendation_card" aria-labelledby="recommendation_title" aria-live="polite">
+            <p class="recommendation_eyebrow">CARARENA PICK</p>
+            <h2 id="recommendation_title">Recommended car</h2>
+            <h3 id="recommended_car_name"></h3>
+            <p id="recommendation_reason"></p>
+            <div class="recommendation_details">
+                <div><h4>Key features</h4><ul id="recommended_features"></ul></div>
+                <div><h4>Advantages in this comparison</h4><ul id="recommended_advantages"></ul></div>
+            </div>
+        </section>
+    </section>
+
+    <!-- === FOOTER === -->
+    <footer id="footer_home_page" class="site_footer">
+    <div class="site_footer_inner">
+        <div class="site_footer_top">
+            <div>
+                <a class="site_footer_brand" href="home_page.html">CarArena<span>.</span></a>
+                <p>Discover the machines. Compare the legends. Find your next drive.</p>
+            </div>
+            <a class="site_footer_cta" href="shop_page.html">Explore the collection <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <nav class="site_footer_columns" aria-label="Footer navigation">
+            <div><h2>Explore</h2><a href="shop_page.html">Shop all cars</a><a href="comparision_page.html">Compare cars</a></div>
+            <div><h2>CarArena</h2><a href="home_page.html">Home</a><a href="about_us(home).html">About us</a><a href="contact_us.html">Contact</a></div>
+            <div><h2>Your account</h2><a href="login_page.html">Sign in</a><a href="sign_up_page.html">Create an account</a></div>
+        </nav>
+        <div class="site_footer_bottom"><p>&copy; 2026 CarArena. All rights reserved.</p><span>Precision <i aria-hidden="true">&middot;</i> Power <i aria-hidden="true">&middot;</i> Pursuit</span></div>
+    </div>
+</footer>
+
+<script src="comparision_page.js"></script>
+</body>
+</html>

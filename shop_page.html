@@ -1,0 +1,1082 @@
+﻿<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CarArena | Shop Cars</title>
+
+
+
+<link rel="stylesheet" href="shop_page.css">
+<link rel="stylesheet" href="theme.css">
+    <script src="theme.js" defer></script>
+    <script src="car_gallery_data.js" defer></script>
+    <script src="shop_page.js" defer></script>
+</head>
+
+<body class="body_shop_page">
+
+
+
+
+<div id="navigation" class="header">
+
+    <div class="logo">
+        <a href="home_page.html" id="h1_home_page" class="inline_gold_wide">
+            <h1>CarArena</h1>
+        </a>
+    </div>
+
+    <button class="menu_toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav">☰</button>
+
+    <nav class="nav_home_page nav" id="nav">
+
+        <a href="home_page.html" id="home_home_page">Home</a>
+
+        <a href="about_us(home).html" id="aboutus_home_page">
+            About Us
+        </a>
+
+        <a href="shop_page.html" id="shop_page" class="inline_gold_wide">
+            Shop
+        </a>
+
+        <a href="comparision_page.html" id="comparision_home_page">
+            Comparision
+        </a>
+
+        <a href="contact_us.html" id="contact_us_home_page">
+            Contact us
+        </a>
+
+        <a href="login_page.html" id="login_home_page">
+            Login
+        </a>
+
+    </nav>
+
+</div>
+
+
+
+<section id="shop_hero">
+
+    <p id="shop_hero_small">
+        PRECISION - POWER - LUXURY
+    </p>
+
+    <h1 id="shop_hero_main_txt">
+        FIND YOUR<br>
+        <span>PERFECT MACHINE</span>
+    </h1>
+
+    <p id="shop_lead">
+        Explore a curated collection of legendary performance,
+        luxury and grand touring automobiles <br> from the world's
+        most iconic automotive marques.
+    </p>
+
+</section>
+
+
+
+<section id="search_section_shop_page">
+
+    <div class="search_box_shop_page">
+
+        <span class="search_icon" aria-hidden="true">⌕</span>
+
+        <input
+            type="text"
+            id="carSearch"
+            list="car_search_suggestions"
+            placeholder="Search your dream car..."
+            aria-label="Search cars by brand or model"
+            autocomplete="off"
+        >
+        <datalist id="car_search_suggestions"></datalist>
+
+    </div>
+
+</section>
+
+
+
+<div id="category_filter_shop_page">
+
+    <button class="category_button_shop_page active">
+        All Cars
+    </button>
+
+    <button class="category_button_shop_page">
+        Performance
+    </button>
+
+    <button class="category_button_shop_page">
+        Luxury & Comfort
+    </button>
+
+    <button class="category_button_shop_page">
+        Grand Touring
+    </button>
+
+</div>
+
+
+
+<div id="brand_filter_shop_page">
+
+    <button class="brand_button_shop_page">All</button>
+
+    <button class="brand_button_shop_page">Porsche</button>
+
+    <button class="brand_button_shop_page">Lamborghini</button>
+
+    <button class="brand_button_shop_page">Ferrari</button>
+
+    <button class="brand_button_shop_page">Bugatti</button>
+
+    <button class="brand_button_shop_page">BMW</button>
+
+    <button class="brand_button_shop_page">Rolls-Royce</button>
+
+    <button class="brand_button_shop_page">Koenigsegg</button>
+
+    <button class="brand_button_shop_page">Pagani</button>
+
+    <button class="brand_button_shop_page">McLaren</button>
+
+    <button class="brand_button_shop_page">Maserati</button>
+
+    <button class="brand_button_shop_page">Aston Martin</button>
+
+    <button class="brand_button_shop_page">Bentley</button>
+
+</div>
+
+<section class="shop_advanced_filters" aria-label="More car filters">
+    <label>Body style
+        <select id="body_filter"><option value="">All body styles</option></select>
+    </label>
+    <label>Powertrain
+        <select id="fuel_filter"><option value="">All fuel types</option></select>
+    </label>
+    <label>Transmission
+        <select id="transmission_filter"><option value="">All transmissions</option></select>
+    </label>
+    <label>Minimum price (USD)
+        <input id="price_min" type="number" min="0" step="10000" placeholder="$0" inputmode="numeric">
+    </label>
+    <label>Maximum price (USD)
+        <input id="price_max" type="number" min="0" step="10000" placeholder="No limit" inputmode="numeric">
+    </label>
+    <button id="reset_filters" type="button">Reset filters</button>
+</section>
+
+<p class="shop_result_count" id="shop_result_count" role="status" aria-live="polite"></p>
+
+<p class="shop_no_results" id="shop_no_results" hidden>No cars match those filters. Try a different search or selection.</p>
+
+
+
+
+
+<section class="collection_shop_page">
+    <div class="category_heading_shop_page">
+        <p>PERFORMANCE</p>
+        <h2 class="inline_white_text">Built to Dominate</h2>
+    </div>
+
+    <!-- =====PORSCHE GROUP=====  -->
+    <div class="subcategory_heading_shop_page">
+        <h3 id="brand-porsche">Porsche</h3>
+    </div>
+
+    <div class="car_grid_shop_page">
+        <!-- Porsche Car 1 -->
+        <article class="car_card_shop_page" id="car-porsche-911-gt3-rs">
+            <!-- Replace src with your image file name -->
+            <img src="Porsche 911 GT3 RS.avif" alt="Porsche 911 GT3 RS" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Porsche</p>
+                <h3 class="car_name_shop_page">911 GT3 RS</h3>
+                <p class="car_description_shop_page">Porsche's track-focused performance icon.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>518 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>3.2s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>296</strong><span>KM/H</span></div>
+                </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$250,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- Porsche Car 2 -->
+        <article class="car_card_shop_page">
+            <img src="918 Spyder.webp" alt="Porsche 918 Spyder" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Porsche</p>
+                <h3 class="car_name_shop_page">918 Spyder</h3>
+                <p class="car_description_shop_page">A legendary hybrid hypercar achievement.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>887 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.6s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>345</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$ 2,500,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- Porsche Car 3 -->
+        <article class="car_card_shop_page">
+            <img src="Porsche 911 Turbo S.webp" alt="Porsche 911 Turbo S" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Porsche</p>
+                <h3 class="car_name_shop_page">911 Turbo S</h3>
+                <p class="car_description_shop_page">The ultimate everyday supercar with insane acceleration.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>640 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.6s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>330</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$272,650+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+    </div>
+
+    <!-- =====LAMBORGHINI GROUP===== -->
+    <div class="subcategory_heading_shop_page">
+        <h3 id="brand-lamborghini">Lamborghini</h3>
+    </div>
+
+    <div class="car_grid_shop_page">
+        <!-- Lamborghini Car 1 -->
+        <article class="car_card_shop_page" id="car-lamborghini-revuelto">
+            <img src="Lamborghini Revuelto.webp" alt="Lamborghini Revuelto" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Lamborghini</p>
+                <h3 class="car_name_shop_page">Revuelto</h3>
+                <p class="car_description_shop_page">A V12 hybrid supercar carrying Lamborghini's unmistakable DNA.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>1,001 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.5s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>350</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$608,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- Lamborghini Car 2 -->
+        <article class="car_card_shop_page">
+            <img src="Lamborghini Aventador SVJ.webp" alt="Lamborghini Aventador SVJ" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Lamborghini</p>
+                <h3 class="car_name_shop_page">Aventador SVJ</h3>
+                <p class="car_description_shop_page">A naturally aspirated V12 icon with aggressive aerodynamics.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>759 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.8s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>350</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$1,000,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- Lamborghini Car 3 -->
+        <article class="car_card_shop_page">
+            <img src="Lamborghini Huracan STO.webp" alt="Lamborghini Huracan STO" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Lamborghini</p>
+                <h3 class="car_name_shop_page">Huracan STO</h3>
+                <p class="car_description_shop_page">A street-homologated super sports car inspired by racing.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>631 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>3.0s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>310</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$450,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+    </div>
+
+    <!-- =====FERRARI GROUP ===== -->
+    <div class="subcategory_heading_shop_page">
+        <h3 id="brand-ferrari">Ferrari</h3>
+    </div>
+
+    <div class="car_grid_shop_page">
+        <!-- Ferrari Car 1 -->
+        <article class="car_card_shop_page" id="car-ferrari-sf90-xx">
+            <img src="Ferrari SF90 XX.avif" alt="Ferrari SF90 XX" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Ferrari</p>
+                <h3 class="car_name_shop_page">SF90 XX</h3>
+                <p class="car_description_shop_page">The first road-legal car in Ferrari's extreme XX program.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>1,016 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.3s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>320</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$2,000,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- Ferrari Car 2 -->
+        <article class="car_card_shop_page">
+            <img src="LaFerrari.webp" alt="LaFerrari" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Ferrari</p>
+                <h3 class="car_name_shop_page">LaFerrari</h3>
+                <p class="car_description_shop_page">Ferrari's definitive hybrid hypercar, combining V12 and electric power.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>950 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.4s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>350</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$5,000,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- Ferrari Car 3 -->
+        <article class="car_card_shop_page">
+            <img src="Ferrari 812 Competizione.webp" alt="Ferrari 812 Competizione" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Ferrari</p>
+                <h3 class="car_name_shop_page">812 Competizione</h3>
+                <p class="car_description_shop_page">The ultimate expression of Ferrari's front-engine V12 lineage.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>819 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.8s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>340</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$1,600,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+    </div>
+
+    <!-- ===== BUGATTI GROUP ===== -->
+    <div class="subcategory_heading_shop_page">
+        <h3 id="brand-bugatti">Bugatti</h3>
+    </div>
+
+    <div class="car_grid_shop_page">
+        <!-- Bugatti Car 1 -->
+        <article class="car_card_shop_page" id="car-bugatti-chiron-super-sport">
+            <img src="Bugatti Chiron Super Sport.webp" alt="Bugatti Chiron Super Sport" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Bugatti</p>
+                <h3 class="car_name_shop_page">Chiron Super Sport</h3>
+                <p class="car_description_shop_page">One of the defining hypercars of the modern era.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>1,578 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.4s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>440</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$5,500,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- Bugatti Car 2 -->
+        <article class="car_card_shop_page">
+            <img src="Bugatti Veyron Super Sport.webp" alt="Bugatti Veyron Super Sport" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Bugatti</p>
+                <h3 class="car_name_shop_page">Veyron Super Sport</h3>
+                <p class="car_description_shop_page">The car that rewrote the rulebook for top speed.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>1,200 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.5s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>431</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$3,000,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- Bugatti Car 3 -->
+        <article class="car_card_shop_page">
+            <img src="Bugatti Divo.webp" alt="Bugatti Divo" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Bugatti</p>
+                <h3 class="car_name_shop_page">Divo</h3>
+                <p class="car_description_shop_page">A Bugatti built for corners, heavily focused on aerodynamics.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>1,500 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.4s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>380</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$10,000,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+       
+    </div>
+
+    <!-- =====KOENIGSEGG GROUP ===== -->
+    <div class="subcategory_heading_shop_page">
+        <h3 id="brand-koenigsegg">Koenigsegg</h3>
+    </div>
+
+    <div class="car_grid_shop_page">
+        <!-- Koenigsegg Car 1 -->
+        <article class="car_card_shop_page" id="car-koenigsegg-jesko-absolut">
+            <img src="Koenigsegg Jesko Absolut.webp" alt="Koenigsegg Jesko Absolut" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Koenigsegg</p>
+                <h3 class="car_name_shop_page">Jesko Absolut</h3>
+                <p class="car_description_shop_page">A hypercar designed around the pursuit of extreme top speed.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>1,600 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.5s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>480+</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$5,500,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- Koenigsegg Car 2 -->
+        <article class="car_card_shop_page">
+            <img src="Koenigsegg Regera.webp" alt="Koenigsegg Regera" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Koenigsegg</p>
+                <h3 class="car_name_shop_page">Regera</h3>
+                <p class="car_description_shop_page">A luxurious megacar utilizing Koenigsegg Direct Drive.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>1,500 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.8s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>400</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$4,000,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- Koenigsegg Car 3 -->
+        <article class="car_card_shop_page">
+            <img src="Koenigsegg Agera RS.webp" alt="Koenigsegg Agera RS" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Koenigsegg</p>
+                <h3 class="car_name_shop_page">Agera RS</h3>
+                <p class="car_description_shop_page">A former world-record holder for fastest production car.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>1,360 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.6s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>447</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$7,000,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+    </div>
+
+    <!-- =====PAGANI GROUP ===== --> 
+    <div class="subcategory_heading_shop_page">
+        <h3 id="brand-pagani">Pagani</h3>
+    </div>
+
+    <div class="car_grid_shop_page">
+        <!-- Pagani Car 1 -->
+        <article class="car_card_shop_page" id="car-pagani-huayra-bc">
+            <img src="Pagani Huayra BC.webp" alt="Pagani Huayra BC" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Pagani</p>
+                <h3 class="car_name_shop_page">Huayra BC</h3>
+                <p class="car_description_shop_page">A track-focused, incredibly lightweight version of the Huayra.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>789 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.8s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>370</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$5,000,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- Pagani Car 2 -->
+        <article class="car_card_shop_page">
+            <img src="Pagani Zonda R.webp" alt="Pagani Zonda R" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Pagani</p>
+                <h3 class="car_name_shop_page">Zonda R</h3>
+                <p class="car_description_shop_page">A pure track weapon and one of the loudest cars ever made.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>740 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.7s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>350</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$6,500,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- Pagani Car 3 -->
+        <article class="car_card_shop_page">
+            <img src="Pagani Utopia.webp" alt="Pagani Utopia" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">Pagani</p>
+                <h3 class="car_name_shop_page">Utopia</h3>
+                <p class="car_description_shop_page">Pagani's newest masterpiece focused on pure driving purity.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>852 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>3.0s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>354</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$3,400,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        
+    </div>
+
+    <!-- ===== MCLAREN GROUP ===== -->
+    <div class="subcategory_heading_shop_page">
+        <h3 id="brand-mclaren">McLaren</h3>
+    </div>
+
+    <div class="car_grid_shop_page">
+        <!-- McLaren Car 1 -->
+        <article class="car_card_shop_page" id="car-mclaren-750s">
+            <img src="McLaren 750S.webp" alt="McLaren 750S" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">McLaren</p>
+                <h3 class="car_name_shop_page">750S</h3>
+                <p class="car_description_shop_page">Lightweight engineering combined with sharp driving character.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>740 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.8s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>332</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$430,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- McLaren Car 2 -->
+        <article class="car_card_shop_page" id="car-mclaren-p1">
+            <img src="McLaren P1.webp" alt="McLaren P1" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">McLaren</p>
+                <h3 class="car_name_shop_page">P1</h3>
+                <p class="car_description_shop_page">One of the defining hybrid hypercars of its generation.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>903 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.8s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>350</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$2,500,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+        <!-- McLaren Car 3 -->
+        <article class="car_card_shop_page">
+            <img src="McLaren Senna.webp" alt="McLaren Senna" class="car_img_shop_page">
+            <div class="car_info_shop_page">
+                <p class="car_brand_shop_page">McLaren</p>
+                <h3 class="car_name_shop_page">Senna</h3>
+                <p class="car_description_shop_page">The most track-focused road car McLaren has ever built.</p>
+                <div class="car_specs_shop_page">
+                    <div class="car_spec_shop_page"><strong>789 HP</strong><span>Power</span></div>
+                    <div class="car_spec_shop_page"><strong>2.8s</strong><span>0-100</span></div>
+                    <div class="car_spec_shop_page"><strong>335</strong><span>KM/H</span></div>
+                </div>
+                <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$2,000,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+            </div>
+        </article>
+
+       
+    </div>
+</section>
+<!-- LUXURY & COMFORT -->
+<!-- 1. LUXURY & COMFORT COLLECTION -->
+    <section class="collection_shop_page">
+        <div class="category_heading_shop_page">
+            <p>LUXURY & COMFORT</p>
+            <h2>Luxury Without Limits</h2>
+        </div>
+
+        <!-- === ROLLS-ROYCE GROUP === -->
+        <div class="subcategory_heading_shop_page">
+            <h3 id="brand-rolls-royce">Rolls-Royce</h3>
+        </div>
+
+        <div class="car_grid_shop_page">
+            <!-- Rolls-Royce Car 1 -->
+            <article class="car_card_shop_page">
+                <img src="Rolls-Royce Phantom.webp" alt="Rolls-Royce Phantom" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">Rolls-Royce</p>
+                    <h3 class="car_name_shop_page">Phantom</h3>
+                    <p class="car_description_shop_page">The ultimate expression of Rolls-Royce luxury and serenity.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>563 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>5.1s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>250</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$493,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Rolls-Royce Car 2 -->
+            <article class="car_card_shop_page" id="car-rolls-royce-ghost">
+                <img src="Rolls-Royce Ghost.webp" alt="Rolls-Royce Ghost" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">Rolls-Royce</p>
+                    <h3 class="car_name_shop_page">Ghost</h3>
+                    <p class="car_description_shop_page">A minimalist and purist approach to ultra-luxury.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>563 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>4.8s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>250</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$354,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Rolls-Royce Car 3 -->
+            <article class="car_card_shop_page">
+                <img src="Rolls-Royce Cullinan.webp" alt="Rolls-Royce Cullinan" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">Rolls-Royce</p>
+                    <h3 class="car_name_shop_page">Cullinan</h3>
+                    <p class="car_description_shop_page">The most luxurious and capable SUV on the planet.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>563 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>5.2s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>250</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$391,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <!-- ===BENTLEY GROUP === -->
+        <div class="subcategory_heading_shop_page">
+            <h3 id="brand-bentley">Bentley</h3>
+        </div>
+
+        <div class="car_grid_shop_page">
+            <!-- Bentley Car 1 -->
+            <article class="car_card_shop_page">
+                <img src="Bentley Flying Spur.webp" alt="Bentley Flying Spur" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">Bentley</p>
+                    <h3 class="car_name_shop_page">Flying Spur</h3>
+                    <p class="car_description_shop_page">Executive luxury combined with serious performance.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>542 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>4.1s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>318</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$214,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Bentley Car 2 -->
+            <article class="car_card_shop_page">
+                <img src="Bentley Bentayga.webp" alt="Bentley Bentayga" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">Bentley</p>
+                    <h3 class="car_name_shop_page">Bentayga</h3>
+                    <p class="car_description_shop_page">A powerful, all-terrain, luxury SUV.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>542 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>4.5s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>290</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$200,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Bentley Car 3 -->
+            <article class="car_card_shop_page" id="car-bentley-continental-gt">
+                <img src="Bentley Continental GT.webp" alt="Bentley Continental GT" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">Bentley</p>
+                    <h3 class="car_name_shop_page">Continental GT</h3>
+                    <p class="car_description_shop_page">The quintessential British grand tourer.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>650 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>3.6s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>335</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$240,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+           
+        </div>
+
+        <!-- ===BMW GROUP ==== -->
+        <div class="subcategory_heading_shop_page">
+            <h3 id="brand-bmw">BMW</h3>
+        </div>
+
+        <div class="car_grid_shop_page">
+            <!-- BMW Car 1 -->
+            <article class="car_card_shop_page">
+                <img src="BMW 7 Series.webp" alt="BMW 7 Series" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">BMW</p>
+                    <h3 class="car_name_shop_page">7 Series</h3>
+                    <p class="car_description_shop_page">The flagship luxury sedan focused on technology.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>536 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>4.2s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>250</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$96,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- BMW Car 2 -->
+            <article class="car_card_shop_page" id="car-bmw-i7">
+                <img src="BMW i7.webp" alt="BMW i7" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">BMW</p>
+                    <h3 class="car_name_shop_page">i7</h3>
+                    <p class="car_description_shop_page">The fully electric executive luxury flagship.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>536 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>4.7s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>240</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$105,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- BMW Car 3 -->
+            <article class="car_card_shop_page">
+                <img src="BMW Alpina B7.webp" alt="BMW Alpina B7" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">BMW</p>
+                    <h3 class="car_name_shop_page">Alpina B7</h3>
+                    <p class="car_description_shop_page">A refined high-performance luxury sedan.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>600 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>3.6s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>330</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$143,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+            
+        </div>
+    </section>
+
+    <!-- 2. GRAND TOURING COLLECTION -->
+    <section class="collection_shop_page">
+        <div class="category_heading_shop_page">
+            <p> GRAND TOURING</p>
+            <h2>Elegance Meets Power</h2>
+        </div>
+
+        <!-- === ASTON MARTIN GROUP === -->
+        <div class="subcategory_heading_shop_page">
+            <h3 id="brand-aston-martin">Aston Martin</h3>
+        </div>
+
+        <div class="car_grid_shop_page">
+            <!-- Aston Martin Car 1 -->
+            <article class="car_card_shop_page" id="car-aston-martin-db12">
+                <img src="Aston Martin DB12.webp" alt="Aston Martin DB12" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">Aston Martin</p>
+                    <h3 class="car_name_shop_page">DB12</h3>
+                    <p class="car_description_shop_page">The world's first super tourer, balancing performance and elegance.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>671 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>3.6s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>325</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$250,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Aston Martin Car 2 -->
+            <article class="car_card_shop_page">
+                <img src="Aston Martin DBS.webp" alt="Aston Martin DBS" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">Aston Martin</p>
+                    <h3 class="car_name_shop_page">DBS 770 Ultimate</h3>
+                    <p class="car_description_shop_page">The ultimate production Aston Martin grand tourer.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>759 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>3.4s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>340</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$387,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Aston Martin Car 3 -->
+            <article class="car_card_shop_page">
+                <img src="Aston Martin Vantage.webp" alt="Aston Martin Vantage" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">Aston Martin</p>
+                    <h3 class="car_name_shop_page">Vantage</h3>
+                    <p class="car_description_shop_page">A pure, unadulterated sports car with striking presence.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>656 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>3.5s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>325</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$191,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+            
+        </div>
+
+        <!-- === MASERATI GROUP === -->
+        <div class="subcategory_heading_shop_page">
+            <h3 id="brand-maserati">Maserati</h3>
+        </div>
+
+        <div class="car_grid_shop_page">
+            <!-- Maserati Car 1 -->
+            <article class="car_card_shop_page">
+                <img src="Maserati GranTurismo.webp" alt="Maserati GranTurismo" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">Maserati</p>
+                    <h3 class="car_name_shop_page">GranTurismo</h3>
+                    <p class="car_description_shop_page">Italian grand touring with a perfect blend of performance and comfort.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>542 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>3.5s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>320</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$174,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Maserati Car 2 -->
+            <article class="car_card_shop_page" id="car-maserati-mc20">
+                <img src="Maserati MC20.webp" alt="Maserati MC20" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">Maserati</p>
+                    <h3 class="car_name_shop_page">MC20</h3>
+                    <p class="car_description_shop_page">A lightweight Italian supercar with a mid-engine V6 character.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>621 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>2.9s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>325</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$215,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Maserati Car 3 -->
+            <article class="car_card_shop_page">
+                <img src="Maserati Quattroporte.webp" alt="Maserati Quattroporte" class="car_img_shop_page">
+                <div class="car_info_shop_page">
+                    <p class="car_brand_shop_page">Maserati</p>
+                    <h3 class="car_name_shop_page">Quattroporte</h3>
+                    <p class="car_description_shop_page">Italian executive luxury with a distinctly sporty personality.</p>
+                    <div class="car_specs_shop_page">
+                        <div class="car_spec_shop_page"><strong>580 HP</strong><span>Power</span></div>
+                        <div class="car_spec_shop_page"><strong>4.5s</strong><span>0-100</span></div>
+                        <div class="car_spec_shop_page"><strong>326</strong><span>KM/H</span></div>
+                    </div>
+                    <div class="car_bottom_shop_page">
+                        <span class="car_price_shop_page">$140,000+</span>
+                        <a href="#" class="explore_button_shop_page">EXPLORE</a>
+                    </div>
+                </div>
+            </article>
+
+           
+        </div>
+    </section>
+
+    <dialog class="car_detail_dialog" id="car_detail_dialog" aria-labelledby="car_detail_title">
+        <article class="car_detail_panel">
+            <button class="car_detail_close" type="button" aria-label="Close car details">&times;</button>
+            <div class="car_detail_gallery_stage">
+                <button class="car_gallery_nav" id="car_gallery_previous" type="button" aria-label="Previous car photo">&larr;</button>
+                <img class="car_detail_image" id="car_detail_image" src="" alt="">
+                <button class="car_gallery_nav" id="car_gallery_next" type="button" aria-label="Next car photo">&rarr;</button>
+            </div>
+            <div class="car_gallery_thumbnails" id="car_gallery_thumbnails" aria-label="Car photo views"></div>
+            <p class="car_gallery_credit" id="car_gallery_credit"></p>
+            <button class="car_image_zoom" id="car_image_zoom" type="button">View image larger</button>
+            <p class="car_detail_brand" id="car_detail_brand"></p>
+            <h2 id="car_detail_title"></h2>
+            <p class="car_detail_description" id="car_detail_description"></p>
+            <h3 class="car_detail_specs_heading">Performance</h3>
+            <div class="car_detail_performance" id="car_detail_performance"></div>
+            <h3 class="car_detail_specs_heading">Vehicle specifications</h3>
+            <p class="car_detail_note">Equipment and figures can vary by model year and market.</p>
+            <div class="car_detail_specs" id="car_detail_specs"></div>
+            <p class="car_detail_price"><span>Starting price shown</span><strong id="car_detail_price"></strong></p>
+        </article>
+    </dialog>
+
+    <dialog class="car_image_viewer" id="car_image_viewer" aria-label="Enlarged car image">
+        <button class="car_detail_close" type="button" aria-label="Close enlarged image">&times;</button>
+        <img id="car_image_viewer_image" alt="">
+    </dialog>
+
+    <dialog class="purchase_dialog" id="purchase_dialog" aria-labelledby="purchase_title">
+        <section class="purchase_panel">
+            <button class="purchase_close" type="button" aria-label="Close purchase options">&times;</button>
+            <p class="purchase_eyebrow">Make your next move</p>
+            <p class="purchase_brand" id="purchase_brand"></p>
+            <h2 id="purchase_title">Purchase options</h2>
+            <p class="purchase_price" id="purchase_price"></p>
+            <div class="purchase_options">
+                <button class="purchase_option purchase_online" id="purchase_online" type="button">
+                    <span class="purchase_option_icon" aria-hidden="true">↗</span>
+                    <span><strong>Buy online</strong><small>Book a one-on-one call with our team</small></span>
+                    <span class="purchase_option_arrow" aria-hidden="true">→</span>
+                </button>
+                <a class="purchase_option" href="contact_us.html">
+                    <span class="purchase_option_icon" aria-hidden="true">☎</span>
+                    <span><strong>Buy from a showroom</strong><small>Contact CarArena in Rajkot, Gujarat</small></span>
+                    <span class="purchase_option_arrow" aria-hidden="true">→</span>
+                </a>
+            </div>
+
+            <form class="call_booking_form" id="call_booking_form" hidden>
+                <h3>Book a one-on-one call</h3>
+                <p>Choose a time and we'll prepare an email request for our team.</p>
+                <label for="booking_name">Your name</label>
+                <input id="booking_name" name="name" autocomplete="name" required>
+                <label for="booking_phone">Phone number</label>
+                <input id="booking_phone" name="phone" type="tel" autocomplete="tel" required>
+                <label for="booking_time">Preferred call time</label>
+                <input id="booking_time" name="time" type="datetime-local" required>
+                <button type="submit" class="call_booking_submit">Continue to email</button>
+                <small class="booking_note">Your email app will open with the request ready to review and send.</small>
+            </form>
+        </section>
+    </dialog>
+
+    <footer id="footer_home_page" class="site_footer">
+    <div class="site_footer_inner">
+        <div class="site_footer_top">
+            <div>
+                <a class="site_footer_brand" href="home_page.html">CarArena<span>.</span></a>
+                <p>Discover the machines. Compare the legends. Find your next drive.</p>
+            </div>
+            <a class="site_footer_cta" href="shop_page.html">Explore the collection <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <nav class="site_footer_columns" aria-label="Footer navigation">
+            <div><h2>Explore</h2><a href="shop_page.html">Shop all cars</a><a href="comparision_page.html">Compare cars</a></div>
+            <div><h2>CarArena</h2><a href="home_page.html">Home</a><a href="about_us(home).html">About us</a><a href="contact_us.html">Contact</a></div>
+            <div><h2>Your account</h2><a href="login_page.html">Sign in</a><a href="sign_up_page.html">Create an account</a></div>
+        </nav>
+        <div class="site_footer_bottom"><p>&copy; 2026 CarArena. All rights reserved.</p><span>Precision <i aria-hidden="true">&middot;</i> Power <i aria-hidden="true">&middot;</i> Pursuit</span></div>
+    </div>
+</footer>
+
+
+
+</body>
+</html>

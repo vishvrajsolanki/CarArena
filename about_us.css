@@ -1,0 +1,424 @@
+﻿/*===about us page===*/
+
+.body_about_us_page{
+    background:
+        radial-gradient(ellipse at 12% 0%, rgba(94, 23, 39, 0.24), transparent 46%),
+        radial-gradient(ellipse at 88% 42%, rgba(37, 49, 68, 0.16), transparent 48%),
+        linear-gradient(135deg, #090a0d 0%, #141317 58%, #09090b 100%);
+    background-attachment: fixed;
+    animation: cararena-page-open 700ms ease both;
+}
+
+.body_about_us_page > :not(#navigation):not(.theme-toggle) {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes cararena-page-open {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .body_about_us_page { animation: none; }
+}
+
+#navigation {
+    animation: cararena-nav-enter 750ms 100ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cararena-nav-enter {
+    from { opacity: 0; transform: translate(-14px, 8px); }
+    to { opacity: 1; transform: none; }
+}
+
+#about_intro {
+    animation: cararena-intro-enter 900ms 160ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes cararena-intro-enter {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #navigation, #about_intro { animation: none; }
+}
+#navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+
+
+    background: rgba(15, 15, 18, 0.539);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    position: sticky;
+    top: 1rem;
+    z-index: 100;
+
+    padding: 0.8rem 2rem;
+    margin: 2rem auto 3rem;
+    width: 96%;
+
+    border-radius: 20px;
+    border: 1px solid rgba(255, 215, 0, 0.25);
+
+
+    box-shadow:
+        0 0 20px rgba(255, 215, 0, 0.08),
+        0 8px 24px rgba(0, 0, 0, 0.4);
+
+    transition: box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+
+#navigation:hover {
+    border-color: rgba(255, 215, 0, 0.45);
+    box-shadow:
+        0 0 30px rgba(255, 215, 0, 0.15),
+        0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+
+#cararena_logo_home_page:hover {
+    transform: scale(1.12) rotate(-3deg);
+    box-shadow: 0 0 18px rgba(255, 215, 0, 0.6);
+}
+
+
+.nav_home_page {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+
+#h1_home_page,
+#home_home_page,
+#aboutus_home_page,
+#shop_page,
+#login_home_page,
+#comparision_home_page,
+#contact_us_home_page {
+    position: relative;
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    padding-bottom: 4px;
+    transition: color 0.3s ease, letter-spacing 0.3s ease;
+}
+
+
+#h1_home_page::after,
+#home_home_page::after,
+#shop_page::after,
+#aboutus_home_page::after,
+#login_home_page::after,
+#comparision_home_page::after,
+#contact_us_home_page::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background: linear-gradient(90deg, #ff6b35, gold);
+    transition: width 0.35s ease;
+}
+
+
+#h1_home_page:hover,
+#home_home_page:hover,
+#aboutus_home_page:hover,
+#shop_page:hover,
+#login_home_page:hover,
+#comparision_home_page:hover,
+#contact_us_home_page:hover {
+    color: gold;
+    letter-spacing: 1px;
+}
+
+#h1_home_page:hover::after,
+#home_home_page:hover::after,
+#shop_page:hover::after,
+#aboutus_home_page:hover::after,
+#login_home_page:hover::after,
+#comparision_home_page:hover::after,
+#contact_us_home_page:hover::after {
+    width: 100%;
+}
+
+.body_about_us_page .glass_panel {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.body_about_us_page .glass_panel:hover {
+    border-color: gold;
+    transform: scale(1.03);
+}
+
+
+.body_about_us_page #about_intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 100px auto 60px;
+    padding: 0 5%;
+}
+
+.body_about_us_page #about_kicker {
+    color: #ff4800;
+    letter-spacing: 3px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.body_about_us_page #about_heading {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    color: white;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.body_about_us_page #about_lead {
+    color: #aaaaaa;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+.body_about_us_page #about_panel {
+    max-width: 600px;
+    margin: 0 auto 80px;
+    padding: 0 5%;
+}
+
+.body_about_us_page #about_panel .glass_panel {
+    padding: 40px;
+    text-align: center;
+}
+
+.body_about_us_page #about_panel h2 {
+    color: white;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.body_about_us_page #about_panel p {
+    color: #aaaaaa;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+.body_about_us_page #about_stats {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto 80px;
+    padding: 0 5%;
+}
+
+.body_about_us_page .stat_panel {
+    text-align: center;
+    padding: 30px;
+    width: 200px;
+}
+
+.body_about_us_page .stat_panel h3 {
+    color: #ff6b35;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.body_about_us_page .stat_panel p {
+    color: #999999;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+
+.body_about_us_page #about_values {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto 80px;
+    padding: 0 5%;
+}
+
+.body_about_us_page .value_panel {
+    padding: 30px;
+    width: 260px;
+    text-align: left;
+}
+
+.body_about_us_page .value_panel h3 {
+    color: white;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    text-transform: uppercase;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.body_about_us_page .value_panel p {
+    color: #aaaaaa;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+
+.body_about_us_page #about_team {
+    max-width: 450px;
+    margin: 0 auto 80px;
+    padding: 0 5%;
+}
+
+.body_about_us_page .team_panel {
+    text-align: center;
+    padding: 40px;
+}
+
+
+.body_about_us_page .team_text {
+    font-style: italic;
+    color: #cccccc;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.body_about_us_page .team_name {
+    color: white;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+.body_about_us_page .team_role {
+    color: #ff6b35;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+
+.body_about_us_page #about_cta {
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto 100px;
+    padding: 0 5%;
+}
+
+.body_about_us_page #about_cta h2 {
+    color: white;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.body_about_us_page #about_cta_button {
+    display: inline-block;
+    padding: 14px 35px;
+    border-radius: 10px;
+    background-color: #ff6b35;
+    color: white;
+    text-decoration: none;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    text-transform: uppercase;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.body_about_us_page #about_cta_button:hover {
+    background-color: #ff4800;
+    transform: scale(1.05);
+
+}
+.body_about_us_page #footer_shop_page {
+    background: #000;
+    padding: 40px 5%;
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 50px;
+}
+
+.body_about_us_page .footer_bottom_shop_page p {
+    color: #777;
+    font-size: 14px;
+}
+
+.body_about_us_page #footer_brand_shop_page {
+    color: #ff4800;
+    font-size: 24px;
+}
+/* ================================
+   RESPONSIVE NAVIGATION
+   ================================ */
+
+.menu_toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: gold;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 768px) {
+
+    #navigation {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 12px 20px;
+        box-sizing: border-box;
+    }
+
+    .logo h1 {
+        margin: 0;
+        font-size: 30px;
+    }
+
+    /* Show hamburger */
+    .menu_toggle {
+        display: block;
+    }
+
+    /* Hide navigation links */
+    .nav_home_page {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding-top: 15px;
+    }
+
+    .nav_home_page.active {
+        display: flex;
+    }
+
+    .nav_home_page a {
+        font-size: 16px;
+    }
+}
+
+
+.inline_gold_wide { color: gold; letter-spacing: 1px; }
